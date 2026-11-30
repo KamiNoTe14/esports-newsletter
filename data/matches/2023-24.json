@@ -1,33 +1,46 @@
 {
   "season": "2023-24",
-  "updated": "2026-11-29T17:46:32.550Z",
+  "updated": "2026-11-30T00:08:12.386Z",
   "matches": [
     {
       "id": "pvceea3bad325e41fb87",
-      "season": "2023-24",
-      "term": "fall",
+      "result": "W",
       "score": {
         "us": 3,
         "them": 0
       },
-      "teamName": "Smash Varsity",
-      "stage": "regular",
-      "week": "",
-      "startsAt": "2023-09-27T20:00:00.000Z",
-      "event": "MHSEL Fall 2023",
-      "gameName": "Super Smash Bros. Ultimate",
-      "teamId": "t3",
-      "status": "final",
       "league": "MHSEL",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "event": "MHSEL Fall 2023",
+      "notes": "",
       "bestOf": 5,
-      "opponent": {
-        "short": "",
-        "team": "Electric Tigers 2",
-        "logo": "",
-        "school": "",
-        "abbr": ""
+      "status": "final",
+      "clinched": "us",
+      "season": "2023-24",
+      "startsAt": "2023-09-27T20:00:00.000Z",
+      "forfeit": null,
+      "current": 3,
+      "level": "Varsity",
+      "source": {
+        "playvs": "ceea3bad-325e-41fb-870e-ebdb5ed42af5"
       },
+      "opponent": {
+        "abbr": "",
+        "logo": "",
+        "team": "Electric Tigers 2",
+        "school": "",
+        "short": ""
+      },
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "teamName": "Smash Varsity",
+      "game": "smash",
+      "term": "fall",
+      "teamId": "t3",
+      "week": "",
+      "stage": "regular",
+      "gameName": "Super Smash Bros. Ultimate",
       "games": [
         {
           "n": 1,
@@ -57,16 +70,6 @@
           }
         }
       ],
-      "level": "Varsity",
-      "source": {
-        "playvs": "ceea3bad-325e-41fb-870e-ebdb5ed42af5"
-      },
-      "result": "W",
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "game": "smash",
       "players": [
         {
           "id": "p-7d79ca92",
@@ -93,18 +96,60 @@
           "stats": {}
         }
       ],
-      "forfeit": null,
-      "clinched": "us",
-      "current": 3,
-      "notes": ""
+      "updatedAt": "2026-10-08T19:56:21.285Z"
     },
     {
       "id": "ACJuoYrbX0GUp1X2H5Py",
-      "clinched": "us",
+      "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
       "gameName": "Rocket League",
-      "seriesOnly": true,
-      "source": {},
+      "event": "MHSEL Fall 2023",
       "perGame": false,
+      "games": [
+        {
+          "n": 1,
+          "us": 0,
+          "them": 0,
+          "winner": "us"
+        },
+        {
+          "n": 2,
+          "us": 0,
+          "them": 0,
+          "winner": "us"
+        },
+        {
+          "n": 3,
+          "us": 0,
+          "them": 0,
+          "winner": "us"
+        }
+      ],
+      "seriesOnly": true,
+      "updatedAt": "2026-10-05T19:50:58.253Z",
+      "level": "Varsity",
+      "current": 3,
+      "result": "W",
+      "league": "MHSEL",
+      "clinched": "us",
+      "startsAt": "2023-09-28T20:00:00.000Z",
+      "week": "1",
+      "stage": "regular",
+      "score": {
+        "us": 3,
+        "them": 0
+      },
+      "source": {},
+      "teamName": "Rocket League Varsity",
+      "term": "fall",
+      "game": "rocket-league",
+      "teamId": "t5",
+      "forfeit": null,
+      "season": "2023-24",
+      "notes": "",
       "bestOf": 5,
       "players": [
         {
@@ -147,75 +192,49 @@
           "name": "Troy Beaudoin"
         }
       ],
-      "league": "MHSEL",
-      "updatedAt": "2026-10-05T19:50:58.253Z",
+      "opponent": {
+        "logo": "",
+        "team": "Fenton High School",
+        "abbr": "FEN",
+        "school": "Fenton High School",
+        "short": ""
+      }
+    },
+    {
+      "id": "pv91ceba4e0fbf4a95b9",
       "current": 3,
-      "games": [
-        {
-          "n": 1,
-          "us": 0,
-          "them": 0,
-          "winner": "us"
-        },
-        {
-          "n": 2,
-          "us": 0,
-          "them": 0,
-          "winner": "us"
-        },
-        {
-          "n": 3,
-          "us": 0,
-          "them": 0,
-          "winner": "us"
-        }
-      ],
-      "level": "Varsity",
+      "source": {
+        "playvs": "91ceba4e-0fbf-4a95-b971-bb2a85f92db4"
+      },
+      "notes": "",
+      "clinched": "them",
+      "startsAt": "2023-10-04T20:00:00.000Z",
+      "season": "2023-24",
+      "teamId": "t3",
+      "week": "",
+      "bestOf": 5,
+      "gameName": "Super Smash Bros. Ultimate",
+      "opponent": {
+        "short": "",
+        "school": "Saline High School",
+        "logo": "",
+        "team": "Saline Kremling Krew",
+        "abbr": ""
+      },
       "stream": {
         "vod": "",
         "live": ""
       },
       "stage": "regular",
       "score": {
-        "us": 3,
-        "them": 0
+        "us": 0,
+        "them": 3
       },
-      "forfeit": null,
-      "notes": "",
-      "week": "1",
-      "teamId": "t5",
-      "event": "MHSEL Fall 2023",
-      "startsAt": "2023-09-28T20:00:00.000Z",
-      "result": "W",
-      "term": "fall",
-      "game": "rocket-league",
       "status": "final",
-      "opponent": {
-        "logo": "",
-        "team": "Fenton High School",
-        "school": "Fenton High School",
-        "short": "",
-        "abbr": "FEN"
-      },
-      "season": "2023-24",
-      "teamName": "Rocket League Varsity"
-    },
-    {
-      "id": "pv91ceba4e0fbf4a95b9",
+      "term": "fall",
       "result": "L",
-      "score": {
-        "them": 3,
-        "us": 0
-      },
-      "status": "final",
-      "event": "MHSEL Fall 2023",
-      "season": "2023-24",
-      "current": 3,
-      "game": "smash",
-      "term": "fall",
-      "notes": "",
-      "clinched": "them",
-      "week": "",
+      "league": "MHSEL",
+      "level": "Varsity",
       "players": [
         {
           "id": "p-7d79ca92",
@@ -242,25 +261,6 @@
           "stats": {}
         }
       ],
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "gameName": "Super Smash Bros. Ultimate",
-      "teamId": "t3",
-      "teamName": "Smash Varsity",
-      "opponent": {
-        "school": "Saline High School",
-        "abbr": "",
-        "team": "Saline Kremling Krew",
-        "short": "",
-        "logo": ""
-      },
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "forfeit": null,
-      "stage": "regular",
-      "startsAt": "2023-10-04T20:00:00.000Z",
-      "bestOf": 5,
       "games": [
         {
           "n": 1,
@@ -290,19 +290,14 @@
           }
         }
       ],
-      "league": "MHSEL",
-      "level": "Varsity",
-      "source": {
-        "playvs": "91ceba4e-0fbf-4a95-b971-bb2a85f92db4"
-      }
+      "teamName": "Smash Varsity",
+      "event": "MHSEL Fall 2023",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "forfeit": null,
+      "game": "smash"
     },
     {
       "id": "qyECFNiPcsCIWZAIb0bN",
-      "seriesOnly": false,
-      "startsAt": "2023-10-05T20:00:00.000Z",
-      "week": "2",
-      "teamId": "t5",
-      "status": "final",
       "players": [
         {
           "stats": {
@@ -377,31 +372,6 @@
           "name": "Joseph Wisniewski"
         }
       ],
-      "term": "fall",
-      "bestOf": 5,
-      "teamName": "Rocket League Varsity",
-      "league": "MHSEL",
-      "event": "MHSEL Fall 2023",
-      "season": "2023-24",
-      "stage": "regular",
-      "forfeit": null,
-      "gameName": "Rocket League",
-      "current": 3,
-      "score": {
-        "them": 0,
-        "us": 3
-      },
-      "notes": "",
-      "updatedAt": "2026-10-05T19:59:41.580Z",
-      "game": "rocket-league",
-      "opponent": {
-        "abbr": "GRA",
-        "school": "Grandville High School",
-        "logo": "",
-        "team": "Grandville High School",
-        "short": ""
-      },
-      "perGame": true,
       "games": [
         {
           "n": 1,
@@ -482,51 +452,103 @@
           }
         }
       ],
+      "perGame": true,
       "stream": {
         "vod": "",
         "live": ""
       },
-      "result": "W",
-      "level": "Varsity",
+      "teamId": "t5",
+      "stage": "regular",
+      "week": "2",
       "source": {},
-      "clinched": "us"
+      "current": 3,
+      "forfeit": null,
+      "updatedAt": "2026-10-05T19:59:41.580Z",
+      "season": "2023-24",
+      "game": "rocket-league",
+      "term": "fall",
+      "level": "Varsity",
+      "status": "final",
+      "notes": "",
+      "startsAt": "2023-10-05T20:00:00.000Z",
+      "clinched": "us",
+      "opponent": {
+        "short": "",
+        "team": "Grandville High School",
+        "school": "Grandville High School",
+        "abbr": "GRA",
+        "logo": ""
+      },
+      "bestOf": 5,
+      "seriesOnly": false,
+      "teamName": "Rocket League Varsity",
+      "score": {
+        "us": 3,
+        "them": 0
+      },
+      "event": "MHSEL Fall 2023",
+      "result": "W",
+      "gameName": "Rocket League",
+      "league": "MHSEL"
     },
     {
       "id": "pv6176abcb657448ef9c",
+      "notes": "",
+      "league": "MHSEL",
+      "teamName": "Smash Varsity",
+      "week": "",
+      "opponent": {
+        "team": "Howell Smash Green",
+        "abbr": "",
+        "logo": "",
+        "short": "",
+        "school": "Howell High School"
+      },
+      "players": [
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-e6d4c255",
+          "name": "Zack Towne",
+          "tag": "Mof#11130",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "result": "L",
+      "forfeit": null,
+      "status": "final",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "game": "smash",
-      "term": "fall",
-      "startsAt": "2023-10-11T20:00:00.000Z",
-      "league": "MHSEL",
-      "week": "",
       "bestOf": 5,
-      "event": "MHSEL Fall 2023",
-      "source": {
-        "playvs": "6176abcb-6574-48ef-9c80-3211048390e7"
-      },
-      "notes": "",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "current": 4,
+      "teamId": "t3",
+      "game": "smash",
       "score": {
         "us": 1,
         "them": 3
       },
-      "opponent": {
-        "abbr": "",
-        "school": "Howell High School",
-        "logo": "",
-        "team": "Howell Smash Green",
-        "short": ""
-      },
-      "teamName": "Smash Varsity",
-      "forfeit": null,
       "stage": "regular",
-      "current": 4,
-      "clinched": "them",
+      "gameName": "Super Smash Bros. Ultimate",
       "season": "2023-24",
-      "level": "Varsity",
+      "event": "MHSEL Fall 2023",
       "games": [
         {
           "n": 1,
@@ -565,54 +587,48 @@
           }
         }
       ],
-      "status": "final",
-      "gameName": "Super Smash Bros. Ultimate",
-      "result": "L",
-      "teamId": "t3",
-      "players": [
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-e6d4c255",
-          "name": "Zack Towne",
-          "tag": "Mof#11130",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ]
+      "source": {
+        "playvs": "6176abcb-6574-48ef-9c80-3211048390e7"
+      },
+      "startsAt": "2023-10-11T20:00:00.000Z",
+      "clinched": "them",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "level": "Varsity",
+      "term": "fall"
     },
     {
       "id": "b89q52rFBiWj0OOCx6eE",
-      "gameName": "Rocket League",
-      "current": 3,
-      "clinched": "us",
-      "teamId": "t5",
-      "result": "W",
-      "score": {
-        "us": 3,
-        "them": 0
-      },
-      "status": "final",
       "seriesOnly": false,
       "notes": "",
-      "season": "2023-24",
-      "event": "MHSEL Fall 2023",
+      "league": "MHSEL",
+      "teamName": "Rocket League Varsity",
+      "week": "3",
+      "result": "W",
       "perGame": true,
+      "opponent": {
+        "team": "North Branch High School",
+        "abbr": "NB",
+        "logo": "",
+        "short": "",
+        "school": "North Branch High School"
+      },
+      "current": 3,
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "status": "final",
+      "term": "fall",
+      "score": {
+        "them": 0,
+        "us": 3
+      },
+      "stage": "regular",
+      "forfeit": null,
+      "bestOf": 5,
+      "updatedAt": "2026-10-05T20:11:18.482Z",
+      "season": "2023-24",
+      "gameName": "Rocket League",
       "players": [
         {
           "games": [
@@ -687,9 +703,11 @@
           "games": []
         }
       ],
-      "startsAt": "2023-10-12T20:00:00.000Z",
+      "teamId": "t5",
+      "level": "Varsity",
       "game": "rocket-league",
-      "term": "fall",
+      "startsAt": "2023-10-12T20:00:00.000Z",
+      "clinched": "us",
       "games": [
         {
           "n": 1,
@@ -767,62 +785,32 @@
           }
         }
       ],
-      "level": "Varsity",
       "source": {},
-      "bestOf": 5,
-      "league": "MHSEL",
-      "stage": "regular",
-      "opponent": {
-        "team": "North Branch High School",
-        "logo": "",
-        "short": "",
-        "school": "North Branch High School",
-        "abbr": "NB"
-      },
-      "updatedAt": "2026-10-05T20:11:18.482Z",
-      "teamName": "Rocket League Varsity",
-      "forfeit": null,
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "week": "3"
+      "event": "MHSEL Fall 2023"
     },
     {
       "id": "pv8493b511fd7b4c2bbf",
-      "season": "2023-24",
-      "current": 3,
-      "result": "W",
-      "status": "final",
-      "players": [
-        {
-          "id": "p-a1be1608",
-          "name": "Lincoln Deman",
-          "tag": "goodnics",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-5310cd2b",
-          "name": "Christian Gatien",
-          "tag": "SsnowyGG",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-88ef0aea",
-          "name": "Kyle Greig",
-          "tag": "Ksquiggly.RL",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "clinched": "us",
       "teamId": "t5",
-      "stage": "regular",
+      "season": "2023-24",
+      "teamName": "Rocket League Varsity",
+      "bestOf": 5,
+      "current": 3,
+      "week": "",
+      "source": {
+        "playvs": "8493b511-fd7b-4c2b-bffc-c7f6182a8790"
+      },
+      "notes": "",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "opponent": {
+        "logo": "",
+        "team": "Ballistic Broncos",
+        "short": "",
+        "abbr": "",
+        "school": ""
+      },
+      "gameName": "Rocket League",
+      "league": "MHSEL",
+      "term": "fall",
       "games": [
         {
           "n": 1,
@@ -903,54 +891,115 @@
           }
         }
       ],
-      "gameName": "Rocket League",
+      "event": "MHSEL Fall 2023",
       "level": "Varsity",
-      "score": {
-        "them": 0,
-        "us": 3
-      },
       "stream": {
         "live": "",
         "vod": ""
       },
-      "week": "",
-      "teamName": "Rocket League Varsity",
-      "event": "MHSEL Fall 2023",
-      "opponent": {
-        "abbr": "",
-        "team": "Ballistic Broncos",
-        "school": "",
-        "logo": "",
-        "short": ""
-      },
-      "notes": "",
-      "bestOf": 5,
-      "league": "MHSEL",
-      "forfeit": null,
-      "source": {
-        "playvs": "8493b511-fd7b-4c2b-bffc-c7f6182a8790"
-      },
+      "status": "final",
+      "clinched": "us",
       "startsAt": "2023-10-12T20:00:00.000Z",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "forfeit": null,
       "game": "rocket-league",
-      "term": "fall"
+      "score": {
+        "us": 3,
+        "them": 0
+      },
+      "stage": "regular",
+      "result": "W",
+      "players": [
+        {
+          "id": "p-a1be1608",
+          "name": "Lincoln Deman",
+          "tag": "goodnics",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-5310cd2b",
+          "name": "Christian Gatien",
+          "tag": "SsnowyGG",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-88ef0aea",
+          "name": "Kyle Greig",
+          "tag": "Ksquiggly.RL",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ]
     },
     {
       "id": "pve4f8f9f7bfc34b3397",
-      "notes": "",
-      "week": "",
-      "stream": {
-        "vod": "",
-        "live": ""
+      "current": 4,
+      "opponent": {
+        "short": "",
+        "school": "",
+        "logo": "",
+        "abbr": "",
+        "team": "Belding Smash"
       },
-      "result": "W",
-      "term": "fall",
+      "forfeit": null,
+      "score": {
+        "them": 1,
+        "us": 3
+      },
+      "season": "2023-24",
+      "week": "",
       "source": {
         "playvs": "e4f8f9f7-bfc3-4b33-9789-538c49180494"
       },
+      "game": "smash",
+      "term": "fall",
       "clinched": "us",
-      "level": "Varsity",
+      "event": "MHSEL Fall 2023",
+      "startsAt": "2023-10-18T20:00:00.000Z",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "notes": "",
+      "teamId": "t3",
+      "players": [
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-e6d4c255",
+          "name": "Zack Towne",
+          "tag": "Mof#11130",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "gameName": "Super Smash Bros. Ultimate",
+      "teamName": "Smash Varsity",
+      "result": "W",
+      "league": "MHSEL",
       "updatedAt": "2026-10-08T19:56:21.285Z",
+      "level": "Varsity",
+      "bestOf": 5,
+      "status": "final",
       "games": [
         {
           "n": 1,
@@ -989,68 +1038,19 @@
           }
         }
       ],
-      "opponent": {
-        "school": "",
-        "abbr": "",
-        "logo": "",
-        "team": "Belding Smash",
-        "short": ""
-      },
-      "game": "smash",
-      "season": "2023-24",
-      "players": [
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-e6d4c255",
-          "name": "Zack Towne",
-          "tag": "Mof#11130",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "gameName": "Super Smash Bros. Ultimate",
-      "startsAt": "2023-10-18T20:00:00.000Z",
-      "event": "MHSEL Fall 2023",
-      "status": "final",
-      "teamId": "t3",
-      "stage": "regular",
-      "bestOf": 5,
-      "forfeit": null,
-      "teamName": "Smash Varsity",
-      "score": {
-        "them": 1,
-        "us": 3
-      },
-      "current": 4,
-      "league": "MHSEL"
+      "stage": "regular"
     },
     {
       "id": "2RcaPpAUyFSu0FENEVj7",
-      "teamName": "Rocket League Varsity",
-      "perGame": true,
       "opponent": {
-        "logo": "",
-        "short": "",
-        "school": "Rockford High School",
         "team": "Rockford High School",
-        "abbr": "ROC"
+        "short": "",
+        "abbr": "ROC",
+        "logo": "",
+        "school": "Rockford High School"
       },
+      "source": {},
+      "bestOf": 5,
       "players": [
         {
           "stats": {
@@ -1125,18 +1125,14 @@
           "alum": true
         }
       ],
-      "game": "rocket-league",
-      "term": "fall",
-      "teamId": "t5",
+      "updatedAt": "2026-10-05T20:13:04.463Z",
+      "teamName": "Rocket League Varsity",
       "week": "4",
-      "startsAt": "2023-10-19T20:00:00.000Z",
-      "result": "W",
-      "status": "final",
-      "seriesOnly": false,
-      "stage": "regular",
+      "notes": "",
+      "forfeit": null,
+      "teamId": "t5",
       "season": "2023-24",
-      "current": 3,
-      "level": "Varsity",
+      "term": "fall",
       "games": [
         {
           "n": 1,
@@ -1217,83 +1213,47 @@
           }
         }
       ],
+      "result": "W",
+      "startsAt": "2023-10-19T20:00:00.000Z",
+      "clinched": "us",
+      "event": "MHSEL Fall 2023",
+      "current": 3,
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "perGame": true,
+      "level": "Varsity",
+      "status": "final",
+      "seriesOnly": false,
+      "gameName": "Rocket League",
+      "game": "rocket-league",
+      "league": "MHSEL",
       "score": {
         "us": 3,
         "them": 0
       },
-      "forfeit": null,
-      "event": "MHSEL Fall 2023",
-      "league": "MHSEL",
-      "notes": "",
-      "bestOf": 5,
-      "source": {},
-      "updatedAt": "2026-10-05T20:13:04.463Z",
-      "gameName": "Rocket League",
-      "clinched": "us",
-      "stream": {
-        "live": "",
-        "vod": ""
-      }
+      "stage": "regular"
     },
     {
       "id": "pve5a311946e38441289",
-      "game": "smash",
-      "current": 3,
-      "season": "2023-24",
-      "forfeit": null,
-      "gameName": "Super Smash Bros. Ultimate",
-      "players": [
-        {
-          "id": "p-348eb1ef",
-          "name": "Nicholas Cipolla",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-c527d65f",
-          "name": "Talan Brown",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "score": {
-        "us": 3,
-        "them": 0
+      "level": "Varsity",
+      "bestOf": 5,
+      "opponent": {
+        "short": "",
+        "school": "",
+        "team": "Dakota High School Green",
+        "abbr": "",
+        "logo": ""
       },
+      "clinched": "us",
       "startsAt": "2023-11-01T20:00:00.000Z",
+      "status": "final",
       "league": "MHSEL",
       "stage": "regular",
-      "bestOf": 5,
-      "teamName": "Smash Varsity",
-      "status": "final",
-      "teamId": "t3",
-      "event": "MHSEL Fall 2023",
-      "source": {
-        "playvs": "e5a31194-6e38-4412-8920-bd9c98384df2"
-      },
-      "result": "W",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "term": "fall",
-      "clinched": "us",
-      "week": "",
-      "notes": "",
+      "gameName": "Super Smash Bros. Ultimate",
       "updatedAt": "2026-10-08T19:56:21.285Z",
-      "level": "Varsity",
+      "result": "W",
       "games": [
         {
           "n": 1,
@@ -1323,116 +1283,60 @@
           }
         }
       ],
-      "opponent": {
-        "short": "",
-        "logo": "",
-        "team": "Dakota High School Green",
-        "abbr": "",
-        "school": ""
+      "teamName": "Smash Varsity",
+      "game": "smash",
+      "term": "fall",
+      "teamId": "t3",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "event": "MHSEL Fall 2023",
+      "score": {
+        "us": 3,
+        "them": 0
+      },
+      "week": "",
+      "players": [
+        {
+          "id": "p-348eb1ef",
+          "name": "Nicholas Cipolla",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-c527d65f",
+          "name": "Talan Brown",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "season": "2023-24",
+      "forfeit": null,
+      "current": 3,
+      "notes": "",
+      "source": {
+        "playvs": "e5a31194-6e38-4412-8920-bd9c98384df2"
       }
     },
     {
       "id": "jAC7zYjwALdcPxj2Z3EQ",
-      "notes": "",
-      "source": {},
-      "teamName": "Rocket League Varsity",
-      "league": "MHSEL",
-      "bestOf": 5,
-      "event": "MHSEL Fall 2023",
-      "opponent": {
-        "short": "",
-        "team": "Marquette Senior High School",
-        "logo": "",
-        "school": "Marquette Senior High School",
-        "abbr": "MAR"
-      },
-      "week": "6",
-      "score": {
-        "us": 3,
-        "them": 2
-      },
-      "startsAt": "2023-11-02T20:00:00.000Z",
-      "term": "fall",
       "game": "rocket-league",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "forfeit": null,
-      "updatedAt": "2026-10-05T20:15:58.116Z",
-      "teamId": "t5",
-      "seriesOnly": false,
+      "teamName": "Rocket League Varsity",
+      "event": "MHSEL Fall 2023",
       "current": 5,
-      "players": [
-        {
-          "tag": "Ksquiggly.RL",
-          "name": "Kyle Greig",
-          "alum": true,
-          "stats": {},
-          "games": [],
-          "private": false,
-          "id": "p-88ef0aea"
-        },
-        {
-          "tag": "goodnics",
-          "id": "p-a1be1608",
-          "alum": true,
-          "name": "Lincoln Deman",
-          "private": false,
-          "stats": {
-            "goals": 7,
-            "assists": 2,
-            "saves": 10,
-            "shots": 14
-          },
-          "games": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "tag": "Tyro.",
-          "id": "p-8a733446",
-          "alum": true,
-          "name": "Troy Beaudoin",
-          "stats": {},
-          "games": [],
-          "private": false
-        },
-        {
-          "tag": "SsnowyGG",
-          "games": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "alum": true,
-          "name": "Christian Gatien",
-          "id": "p-5310cd2b",
-          "private": false,
-          "stats": {
-            "goals": 4,
-            "assists": 7,
-            "saves": 7,
-            "shots": 19
-          }
-        },
-        {
-          "alum": true,
-          "name": "Joseph Wisniewski",
-          "stats": {},
-          "id": "p-a7fe3ce9",
-          "games": [],
-          "tag": "GoodName.mp4",
-          "private": false
-        }
-      ],
-      "level": "Varsity",
       "games": [
         {
           "n": 1,
@@ -1535,20 +1439,129 @@
           }
         }
       ],
+      "seriesOnly": false,
       "perGame": true,
-      "stage": "regular",
-      "season": "2023-24",
-      "gameName": "Rocket League",
-      "status": "final",
+      "league": "MHSEL",
+      "level": "Varsity",
+      "term": "fall",
       "result": "W",
-      "clinched": "us"
+      "opponent": {
+        "abbr": "MAR",
+        "team": "Marquette Senior High School",
+        "logo": "",
+        "school": "Marquette Senior High School",
+        "short": ""
+      },
+      "status": "final",
+      "score": {
+        "them": 2,
+        "us": 3
+      },
+      "stage": "regular",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "bestOf": 5,
+      "gameName": "Rocket League",
+      "week": "6",
+      "teamId": "t5",
+      "season": "2023-24",
+      "players": [
+        {
+          "tag": "Ksquiggly.RL",
+          "name": "Kyle Greig",
+          "alum": true,
+          "stats": {},
+          "games": [],
+          "private": false,
+          "id": "p-88ef0aea"
+        },
+        {
+          "tag": "goodnics",
+          "id": "p-a1be1608",
+          "alum": true,
+          "name": "Lincoln Deman",
+          "private": false,
+          "stats": {
+            "goals": 7,
+            "assists": 2,
+            "saves": 10,
+            "shots": 14
+          },
+          "games": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "tag": "Tyro.",
+          "id": "p-8a733446",
+          "alum": true,
+          "name": "Troy Beaudoin",
+          "stats": {},
+          "games": [],
+          "private": false
+        },
+        {
+          "tag": "SsnowyGG",
+          "games": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "alum": true,
+          "name": "Christian Gatien",
+          "id": "p-5310cd2b",
+          "private": false,
+          "stats": {
+            "goals": 4,
+            "assists": 7,
+            "saves": 7,
+            "shots": 19
+          }
+        },
+        {
+          "alum": true,
+          "name": "Joseph Wisniewski",
+          "stats": {},
+          "id": "p-a7fe3ce9",
+          "games": [],
+          "tag": "GoodName.mp4",
+          "private": false
+        }
+      ],
+      "clinched": "us",
+      "startsAt": "2023-11-02T20:00:00.000Z",
+      "notes": "",
+      "forfeit": null,
+      "updatedAt": "2026-10-05T20:15:58.116Z",
+      "source": {}
     },
     {
       "id": "pv1e7cfcf792ea4b12a4",
-      "forfeit": null,
+      "season": "2023-24",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "score": {
+        "us": 3,
+        "them": 1
+      },
+      "stage": "regular",
+      "teamName": "Smash Varsity",
       "teamId": "t3",
-      "week": "",
+      "game": "smash",
+      "current": 4,
+      "bestOf": 5,
       "level": "Varsity",
+      "term": "fall",
+      "source": {
+        "playvs": "1e7cfcf7-92ea-4b12-a406-0f8ee046d4f3"
+      },
       "games": [
         {
           "n": 1,
@@ -1587,15 +1600,27 @@
           }
         }
       ],
-      "stage": "regular",
-      "term": "fall",
-      "game": "smash",
-      "season": "2023-24",
-      "clinched": "us",
-      "result": "W",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "event": "MHSEL Fall 2023",
+      "opponent": {
+        "school": "",
+        "short": "",
+        "logo": "",
+        "abbr": "",
+        "team": "MHS Smash"
+      },
+      "week": "",
       "gameName": "Super Smash Bros. Ultimate",
+      "league": "MHSEL",
+      "notes": "",
+      "clinched": "us",
+      "startsAt": "2023-11-08T21:00:00.000Z",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
       "status": "final",
+      "forfeit": null,
+      "result": "W",
       "players": [
         {
           "id": "p-348eb1ef",
@@ -1621,49 +1646,13 @@
           "alum": true,
           "stats": {}
         }
-      ],
-      "source": {
-        "playvs": "1e7cfcf7-92ea-4b12-a406-0f8ee046d4f3"
-      },
-      "league": "MHSEL",
-      "bestOf": 5,
-      "teamName": "Smash Varsity",
-      "opponent": {
-        "abbr": "",
-        "logo": "",
-        "school": "",
-        "team": "MHS Smash",
-        "short": ""
-      },
-      "score": {
-        "us": 3,
-        "them": 1
-      },
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "notes": "",
-      "current": 4,
-      "startsAt": "2023-11-08T21:00:00.000Z",
-      "event": "MHSEL Fall 2023"
+      ]
     },
     {
       "id": "flN7Q3gtoYOBvUjhQUXR",
-      "result": "L",
-      "status": "final",
-      "season": "2023-24",
-      "teamName": "Rocket League Varsity",
-      "updatedAt": "2026-10-05T20:21:01.147Z",
-      "stage": "regular",
-      "opponent": {
-        "abbr": "DCC",
-        "team": "Detroit Catholic Central",
-        "school": "Detroit Catholic Central",
-        "short": "",
-        "logo": ""
-      },
-      "current": 5,
+      "startsAt": "2023-11-09T21:00:00.000Z",
+      "clinched": "them",
+      "level": "Varsity",
       "games": [
         {
           "n": 1,
@@ -1796,8 +1785,27 @@
           }
         }
       ],
-      "level": "Varsity",
+      "term": "fall",
+      "event": "MHSEL Fall 2023",
+      "league": "MHSEL",
+      "gameName": "Rocket League",
       "perGame": true,
+      "result": "L",
+      "score": {
+        "them": 3,
+        "us": 2
+      },
+      "stage": "regular",
+      "updatedAt": "2026-10-05T20:21:01.147Z",
+      "current": 5,
+      "game": "rocket-league",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "status": "final",
+      "forfeit": null,
+      "bestOf": 5,
       "players": [
         {
           "name": "Kyle Greig",
@@ -1878,94 +1886,58 @@
           "id": "p-a7fe3ce9"
         }
       ],
-      "startsAt": "2023-11-09T21:00:00.000Z",
+      "season": "2023-24",
       "teamId": "t5",
-      "stream": {
-        "live": "",
-        "vod": ""
+      "opponent": {
+        "abbr": "DCC",
+        "team": "Detroit Catholic Central",
+        "logo": "",
+        "school": "Detroit Catholic Central",
+        "short": ""
       },
-      "term": "fall",
-      "game": "rocket-league",
-      "forfeit": null,
-      "score": {
-        "us": 2,
-        "them": 3
-      },
-      "clinched": "them",
-      "week": "7",
-      "event": "MHSEL Fall 2023",
-      "gameName": "Rocket League",
-      "bestOf": 5,
+      "teamName": "Rocket League Varsity",
       "seriesOnly": false,
-      "league": "MHSEL",
       "notes": "",
+      "week": "7",
       "source": {}
     },
     {
       "id": "pvd5226a87c6574afeb5",
-      "startsAt": "2023-11-15T21:00:00.000Z",
-      "week": "",
-      "term": "fall",
-      "players": [
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-348eb1ef",
-          "name": "Nicholas Cipolla",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-c527d65f",
-          "name": "Talan Brown",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "teamName": "Smash Varsity",
-      "forfeit": null,
+      "season": "2023-24",
       "event": "MHSEL Fall 2023",
-      "current": 4,
-      "stage": "regular",
       "gameName": "Super Smash Bros. Ultimate",
-      "result": "L",
+      "source": {
+        "playvs": "d5226a87-c657-4afe-b5b7-dedbb8e5cb5e"
+      },
+      "score": {
+        "us": 1,
+        "them": 3
+      },
+      "teamName": "Smash Varsity",
+      "teamId": "t3",
+      "opponent": {
+        "school": "Williamston High School",
+        "short": "",
+        "abbr": "",
+        "logo": "",
+        "team": "TED Talk"
+      },
       "stream": {
         "live": "",
         "vod": ""
       },
-      "score": {
-        "them": 3,
-        "us": 1
-      },
-      "source": {
-        "playvs": "d5226a87-c657-4afe-b5b7-dedbb8e5cb5e"
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "clinched": "them",
       "notes": "",
-      "game": "smash",
-      "status": "final",
-      "teamId": "t3",
-      "bestOf": 5,
-      "opponent": {
-        "short": "",
-        "abbr": "",
-        "team": "TED Talk",
-        "logo": "",
-        "school": "Williamston High School"
-      },
+      "startsAt": "2023-11-15T21:00:00.000Z",
       "league": "MHSEL",
-      "season": "2023-24",
+      "current": 4,
+      "forfeit": null,
+      "week": "",
       "level": "Varsity",
+      "result": "L",
+      "term": "fall",
+      "game": "smash",
+      "bestOf": 5,
       "games": [
         {
           "n": 1,
@@ -2004,14 +1976,47 @@
           }
         }
       ],
-      "clinched": "them"
+      "stage": "regular",
+      "players": [
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-348eb1ef",
+          "name": "Nicholas Cipolla",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-c527d65f",
+          "name": "Talan Brown",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "status": "final"
     },
     {
       "id": "G71uwjLw4HJnYuvRcJ5X",
       "level": "Varsity",
-      "game": "rocket-league",
+      "seriesOnly": false,
       "term": "fall",
-      "teamId": "t5",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "status": "final",
+      "result": "L",
       "games": [
         {
           "n": 1,
@@ -2032,23 +2037,19 @@
           "winner": "them"
         }
       ],
+      "gameName": "Rocket League",
+      "event": "MHSEL Fall 2023",
+      "current": 3,
       "stage": "regular",
-      "forfeit": null,
-      "teamName": "Rocket League Varsity",
-      "opponent": {
-        "school": "Saline High School",
-        "abbr": "SAL",
-        "logo": "",
-        "team": "Saline High School",
-        "short": ""
+      "score": {
+        "them": 3,
+        "us": 0
       },
-      "seriesOnly": false,
-      "updatedAt": "2026-10-05T20:22:50.917Z",
-      "season": "2023-24",
-      "week": "8",
+      "game": "rocket-league",
+      "league": "MHSEL",
       "startsAt": "2023-11-16T21:00:00.000Z",
-      "status": "final",
-      "result": "L",
+      "clinched": "them",
+      "perGame": false,
       "source": {},
       "players": [
         {
@@ -2106,93 +2107,34 @@
           "tag": "GoodName.mp4"
         }
       ],
-      "league": "MHSEL",
+      "teamName": "Rocket League Varsity",
+      "forfeit": null,
+      "season": "2023-24",
+      "week": "8",
+      "opponent": {
+        "logo": "",
+        "team": "Saline High School",
+        "abbr": "SAL",
+        "short": "",
+        "school": "Saline High School"
+      },
+      "updatedAt": "2026-10-05T20:22:50.917Z",
+      "teamId": "t5",
       "bestOf": 5,
-      "perGame": false,
-      "notes": "",
+      "notes": ""
+    },
+    {
+      "id": "pvccf84df5958b4e059a",
+      "week": "",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "event": "MHSEL Fall 2023",
-      "clinched": "them",
-      "current": 3,
-      "score": {
-        "us": 0,
-        "them": 3
-      },
-      "gameName": "Rocket League"
-    },
-    {
-      "id": "pvccf84df5958b4e059a",
-      "term": "fall",
-      "notes": "",
-      "season": "2023-24",
-      "forfeit": null,
-      "current": 3,
-      "gameName": "Rocket League",
-      "week": "",
-      "startsAt": "2023-11-16T21:00:00.000Z",
-      "status": "final",
-      "players": [
-        {
-          "id": "p-5310cd2b",
-          "name": "Christian Gatien",
-          "tag": "SsnowyGG",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "saves": 0,
-            "shots": 0
-          },
-          "games": [
-            1
-          ]
-        },
-        {
-          "id": "p-e6d4c255",
-          "name": "Zack Towne",
-          "tag": "Mof#11130",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "saves": 0,
-            "shots": 1
-          },
-          "games": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "id": "p-61bdc66e",
-          "name": "Fred Nikitin",
-          "tag": "Stupid Nonsense",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 1,
-            "assists": 0,
-            "saves": 3,
-            "shots": 3
-          },
-          "games": [
-            1,
-            2,
-            3
-          ]
-        }
-      ],
       "teamId": "t5",
-      "teamName": "Rocket League Varsity",
-      "bestOf": 5,
+      "game": "rocket-league",
+      "term": "fall",
       "level": "Varsity",
-      "league": "MHSEL",
+      "season": "2023-24",
       "games": [
         {
           "n": 1,
@@ -2261,45 +2203,94 @@
           }
         }
       ],
-      "perGame": true,
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "result": "L",
-      "updatedAt": "2026-10-22T19:30:11.708Z",
-      "game": "rocket-league",
-      "clinched": "them",
       "source": {
         "playvs": "ccf84df5-958b-4e05-9ad7-cf6f1183efaf"
       },
-      "event": "MHSEL Fall 2023",
-      "score": {
-        "them": 3,
-        "us": 0
-      },
       "stage": "regular",
+      "bestOf": 5,
+      "players": [
+        {
+          "id": "p-5310cd2b",
+          "name": "Christian Gatien",
+          "tag": "SsnowyGG",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "saves": 0,
+            "shots": 0
+          },
+          "games": [
+            1
+          ]
+        },
+        {
+          "id": "p-e6d4c255",
+          "name": "Zack Towne",
+          "tag": "Mof#11130",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "saves": 0,
+            "shots": 1
+          },
+          "games": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "p-61bdc66e",
+          "name": "Fred Nikitin",
+          "tag": "Stupid Nonsense",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 1,
+            "assists": 0,
+            "saves": 3,
+            "shots": 3
+          },
+          "games": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "score": {
+        "us": 0,
+        "them": 3
+      },
+      "teamName": "Rocket League Varsity",
+      "status": "final",
+      "event": "MHSEL Fall 2023",
+      "perGame": true,
+      "gameName": "Rocket League",
+      "notes": "",
+      "current": 3,
+      "clinched": "them",
+      "forfeit": null,
+      "result": "L",
+      "startsAt": "2023-11-16T21:00:00.000Z",
+      "updatedAt": "2026-10-22T19:30:11.708Z",
+      "league": "MHSEL",
       "opponent": {
-        "school": "",
-        "abbr": "",
-        "team": "Saline Stick Shifters",
+        "short": "",
         "logo": "",
-        "short": ""
+        "abbr": "",
+        "school": "",
+        "team": "Saline Stick Shifters"
       }
     },
     {
       "id": "gp0ZrpypmuOMLgu8FNbw",
-      "updatedAt": "2026-10-05T20:24:51.909Z",
-      "result": "W",
-      "score": {
-        "us": 4,
-        "them": 0
-      },
-      "status": "final",
-      "notes": "",
-      "season": "2023-24",
-      "perGame": false,
-      "event": "MHSEL Fall 2023",
+      "forfeit": null,
+      "teamName": "Rocket League Varsity",
       "players": [
         {
           "games": [
@@ -2371,28 +2362,25 @@
           "tag": "GoodName.mp4"
         }
       ],
-      "startsAt": "2023-11-27T21:00:00.000Z",
-      "current": 4,
+      "source": {},
+      "term": "fall",
+      "bestOf": 7,
+      "game": "rocket-league",
+      "season": "2023-24",
+      "notes": "",
+      "teamId": "t5",
       "opponent": {
-        "team": "Belleville High School",
-        "school": "Belleville High School",
-        "logo": "",
         "short": "",
+        "logo": "",
+        "school": "Belleville High School",
+        "team": "Belleville High School",
         "abbr": "BEL"
       },
-      "teamId": "t5",
-      "teamName": "Rocket League Varsity",
-      "clinched": "us",
       "gameName": "Rocket League",
-      "week": "Round of 32",
-      "forfeit": null,
-      "stream": {
-        "vod": "",
-        "live": "https://youtu.be/PL9CjheFQ0w"
-      },
-      "term": "fall",
-      "game": "rocket-league",
+      "result": "W",
+      "updatedAt": "2026-10-05T20:24:51.909Z",
       "level": "Varsity",
+      "event": "MHSEL Fall 2023",
       "games": [
         {
           "n": 1,
@@ -2419,15 +2407,39 @@
           "winner": "us"
         }
       ],
+      "status": "final",
+      "stream": {
+        "vod": "",
+        "live": "https://youtu.be/PL9CjheFQ0w"
+      },
+      "clinched": "us",
+      "startsAt": "2023-11-27T21:00:00.000Z",
       "seriesOnly": false,
+      "perGame": false,
       "stage": "playoffs",
-      "source": {},
+      "score": {
+        "us": 4,
+        "them": 0
+      },
       "league": "MHSEL",
-      "bestOf": 7
+      "current": 4,
+      "week": "Round of 32"
     },
     {
       "id": "pvf3556ab14f414b5d81",
+      "league": "MHSEL",
+      "result": "L",
+      "event": "MHSEL Fall 2023",
+      "score": {
+        "them": 3,
+        "us": 0
+      },
+      "forfeit": null,
+      "current": 3,
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "bestOf": 5,
+      "notes": "",
+      "status": "final",
       "players": [
         {
           "id": "p-c527d65f",
@@ -2454,19 +2466,19 @@
           "stats": {}
         }
       ],
-      "notes": "",
-      "clinched": "them",
-      "league": "MHSEL",
-      "teamId": "t3",
-      "status": "final",
-      "opponent": {
-        "abbr": "",
-        "short": "",
-        "logo": "",
-        "team": "BCC SSB Varsity",
-        "school": "Bay City Central High School"
+      "season": "2023-24",
+      "teamName": "Smash Varsity",
+      "level": "Varsity",
+      "game": "smash",
+      "term": "fall",
+      "week": "",
+      "gameName": "Super Smash Bros. Ultimate",
+      "source": {
+        "playvs": "f3556ab1-4f41-4b5d-8196-9c7ece601c66"
       },
-      "current": 3,
+      "stage": "playoffs",
+      "teamId": "t3",
+      "clinched": "them",
       "games": [
         {
           "n": 1,
@@ -2496,36 +2508,82 @@
           }
         }
       ],
-      "game": "smash",
-      "season": "2023-24",
-      "level": "Varsity",
-      "forfeit": null,
-      "gameName": "Super Smash Bros. Ultimate",
-      "result": "L",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "teamName": "Smash Varsity",
-      "term": "fall",
-      "event": "MHSEL Fall 2023",
-      "source": {
-        "playvs": "f3556ab1-4f41-4b5d-8196-9c7ece601c66"
-      },
-      "week": "",
-      "score": {
-        "them": 3,
-        "us": 0
-      },
       "startsAt": "2023-11-27T21:00:00.000Z",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "stage": "playoffs"
+      "opponent": {
+        "short": "",
+        "team": "BCC SSB Varsity",
+        "school": "Bay City Central High School",
+        "logo": "",
+        "abbr": ""
+      }
     },
     {
       "id": "pva5410fa75f7c4e75b5",
+      "gameName": "Rocket League",
+      "score": {
+        "us": 4,
+        "them": 0
+      },
+      "week": "",
+      "teamName": "Rocket League Varsity",
+      "event": "MHSEL Fall 2023",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "term": "fall",
       "game": "rocket-league",
+      "teamId": "t5",
+      "source": {
+        "playvs": "a5410fa7-5f7c-4e75-b520-b3c0cbf4e84e"
+      },
+      "notes": "",
+      "opponent": {
+        "logo": "",
+        "abbr": "",
+        "short": "",
+        "team": "Dakota High School Blue",
+        "school": ""
+      },
       "startsAt": "2023-11-29T21:00:00.000Z",
+      "season": "2023-24",
+      "clinched": "us",
+      "status": "final",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "level": "Varsity",
+      "current": 4,
+      "bestOf": 7,
+      "forfeit": null,
+      "players": [
+        {
+          "id": "p-5310cd2b",
+          "name": "Christian Gatien",
+          "tag": "SsnowyGG",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-88ef0aea",
+          "name": "Kyle Greig",
+          "tag": "Ksquiggly.RL",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-a1be1608",
+          "name": "Lincoln Deman",
+          "tag": "goodnics",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
       "games": [
         {
           "n": 1,
@@ -2632,89 +2690,17 @@
           }
         }
       ],
-      "players": [
-        {
-          "id": "p-5310cd2b",
-          "name": "Christian Gatien",
-          "tag": "SsnowyGG",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-88ef0aea",
-          "name": "Kyle Greig",
-          "tag": "Ksquiggly.RL",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-a1be1608",
-          "name": "Lincoln Deman",
-          "tag": "goodnics",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "teamName": "Rocket League Varsity",
-      "forfeit": null,
-      "notes": "",
-      "current": 4,
-      "gameName": "Rocket League",
       "result": "W",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "source": {
-        "playvs": "a5410fa7-5f7c-4e75-b520-b3c0cbf4e84e"
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "event": "MHSEL Fall 2023",
-      "status": "final",
-      "week": "",
-      "teamId": "t5",
-      "opponent": {
-        "logo": "",
-        "team": "Dakota High School Blue",
-        "short": "",
-        "school": "",
-        "abbr": ""
-      },
-      "bestOf": 7,
       "stage": "playoffs",
-      "league": "MHSEL",
-      "score": {
-        "them": 0,
-        "us": 4
-      },
-      "term": "fall",
-      "season": "2023-24",
-      "clinched": "us"
+      "league": "MHSEL"
     },
     {
       "id": "sqqvvdTXH8Lm6CYOIGc2",
-      "seriesOnly": false,
-      "term": "fall",
-      "notes": "",
-      "perGame": false,
-      "week": "Round of 16",
-      "opponent": {
-        "school": "Dakota High School",
-        "logo": "",
-        "team": "Dakota High School",
-        "abbr": "DAK",
-        "short": ""
-      },
+      "gameName": "Rocket League",
+      "level": "Varsity",
+      "teamName": "Rocket League Varsity",
+      "league": "MHSEL",
       "result": "W",
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "updatedAt": "2026-10-05T20:26:36.991Z",
-      "source": {},
       "games": [
         {
           "n": 1,
@@ -2741,17 +2727,33 @@
           "winner": "us"
         }
       ],
-      "clinched": "us",
-      "level": "Varsity",
+      "status": "final",
+      "opponent": {
+        "abbr": "DAK",
+        "logo": "",
+        "team": "Dakota High School",
+        "school": "Dakota High School",
+        "short": ""
+      },
+      "stage": "playoffs",
       "bestOf": 7,
       "startsAt": "2023-11-29T21:00:00.000Z",
-      "league": "MHSEL",
+      "clinched": "us",
+      "event": "MHSEL Fall 2023",
+      "week": "Round of 16",
+      "source": {},
+      "season": "2023-24",
       "current": 4,
-      "teamName": "Rocket League Varsity",
-      "game": "rocket-league",
-      "teamId": "t5",
+      "score": {
+        "them": 0,
+        "us": 4
+      },
       "forfeit": null,
-      "status": "final",
+      "game": "rocket-league",
+      "term": "fall",
+      "perGame": false,
+      "teamId": "t5",
+      "notes": "",
       "players": [
         {
           "games": [
@@ -2823,25 +2825,27 @@
           "games": []
         }
       ],
-      "event": "MHSEL Fall 2023",
-      "score": {
-        "them": 0,
-        "us": 4
-      },
-      "season": "2023-24",
-      "stage": "playoffs",
-      "gameName": "Rocket League"
+      "updatedAt": "2026-10-05T20:26:36.991Z",
+      "seriesOnly": false,
+      "stream": {
+        "live": "",
+        "vod": ""
+      }
     },
     {
       "id": "PdPmjhtDg8ejsvjfxxhB",
       "week": "Quarterfinal",
-      "league": "MHSEL",
-      "bestOf": 7,
-      "source": {},
-      "startsAt": "2023-12-01T21:00:00.000Z",
+      "gameName": "Rocket League",
       "stage": "playoffs",
-      "forfeit": null,
-      "level": "Varsity",
+      "score": {
+        "them": 2,
+        "us": 4
+      },
+      "source": {},
+      "bestOf": 7,
+      "perGame": true,
+      "event": "MHSEL Fall 2023",
+      "seriesOnly": false,
       "games": [
         {
           "n": 1,
@@ -3000,30 +3004,16 @@
           }
         }
       ],
-      "term": "fall",
-      "game": "rocket-league",
-      "stream": {
-        "vod": "",
-        "live": "https://youtu.be/Trz7rZWNkTo"
-      },
-      "teamName": "Rocket League Varsity",
-      "opponent": {
-        "abbr": "DC",
-        "school": "Divine Child High School",
-        "short": "",
-        "logo": "",
-        "team": "Divine Child High School"
-      },
-      "event": "MHSEL Fall 2023",
-      "notes": "",
       "clinched": "us",
-      "score": {
-        "them": 2,
-        "us": 4
-      },
+      "startsAt": "2023-12-01T21:00:00.000Z",
       "teamId": "t5",
-      "gameName": "Rocket League",
+      "level": "Varsity",
+      "season": "2023-24",
       "current": 6,
+      "game": "rocket-league",
+      "forfeit": null,
+      "result": "W",
+      "notes": "",
       "status": "final",
       "players": [
         {
@@ -3099,17 +3089,79 @@
           "name": "Joseph Wisniewski"
         }
       ],
-      "perGame": true,
-      "result": "W",
+      "stream": {
+        "vod": "",
+        "live": "https://youtu.be/Trz7rZWNkTo"
+      },
+      "teamName": "Rocket League Varsity",
       "updatedAt": "2026-10-05T20:33:43.869Z",
-      "season": "2023-24",
-      "seriesOnly": false
+      "opponent": {
+        "logo": "",
+        "school": "Divine Child High School",
+        "short": "",
+        "team": "Divine Child High School",
+        "abbr": "DC"
+      },
+      "term": "fall",
+      "league": "MHSEL"
     },
     {
       "id": "QL52moN4rlOQ5UiFar42",
-      "source": {},
-      "bestOf": 7,
+      "term": "fall",
+      "result": "W",
+      "seriesOnly": true,
+      "stream": {
+        "live": "https://youtu.be/NBTij5eZnx4",
+        "vod": ""
+      },
+      "status": "final",
+      "stage": "playoffs",
+      "score": {
+        "us": 4,
+        "them": 1
+      },
+      "gameName": "Rocket League",
+      "updatedAt": "2026-10-05T20:36:08.833Z",
+      "game": "rocket-league",
+      "games": [
+        {
+          "n": 1,
+          "us": 0,
+          "them": 0,
+          "winner": "us"
+        },
+        {
+          "n": 2,
+          "us": 0,
+          "them": 0,
+          "winner": "us"
+        },
+        {
+          "n": 3,
+          "us": 0,
+          "them": 0,
+          "winner": "us"
+        },
+        {
+          "n": 4,
+          "us": 0,
+          "them": 0,
+          "winner": "us"
+        },
+        {
+          "n": 5,
+          "us": 0,
+          "them": 0,
+          "winner": "them"
+        }
+      ],
+      "current": 5,
+      "event": "MHSEL Fall 2023 State Championships at Oakland University",
+      "level": "Varsity",
+      "perGame": false,
       "league": "MHSEL",
+      "startsAt": "2023-12-09T15:00:00.000Z",
+      "clinched": "us",
       "players": [
         {
           "private": false,
@@ -3169,8 +3221,32 @@
           "id": "p-a7fe3ce9"
         }
       ],
-      "startsAt": "2023-12-09T15:00:00.000Z",
-      "perGame": false,
+      "notes": "",
+      "forfeit": null,
+      "teamName": "Rocket League Varsity",
+      "source": {},
+      "bestOf": 7,
+      "opponent": {
+        "short": "",
+        "logo": "",
+        "abbr": "DCC",
+        "school": "Detroit Catholic Central",
+        "team": "Detroit Catholic Central"
+      },
+      "week": "Semifinal",
+      "teamId": "t5",
+      "season": "2023-24"
+    },
+    {
+      "id": "sXH5skx5S8zgYVJHUIjo",
+      "teamId": "t5",
+      "stream": {
+        "live": "https://youtu.be/P6Rm-8SNoXU",
+        "vod": ""
+      },
+      "level": "Varsity",
+      "seriesOnly": true,
+      "season": "2023-24",
       "games": [
         {
           "n": 1,
@@ -3188,72 +3264,32 @@
           "n": 3,
           "us": 0,
           "them": 0,
-          "winner": "us"
+          "winner": "them"
         },
         {
           "n": 4,
           "us": 0,
           "them": 0,
-          "winner": "us"
+          "winner": "them"
         },
         {
           "n": 5,
           "us": 0,
           "them": 0,
           "winner": "them"
+        },
+        {
+          "n": 6,
+          "us": 0,
+          "them": 0,
+          "winner": "them"
         }
       ],
-      "level": "Varsity",
-      "seriesOnly": true,
       "stage": "playoffs",
-      "current": 5,
-      "opponent": {
-        "school": "Detroit Catholic Central",
-        "logo": "",
-        "team": "Detroit Catholic Central",
-        "abbr": "DCC",
-        "short": ""
-      },
-      "updatedAt": "2026-10-05T20:36:08.833Z",
-      "stream": {
-        "live": "https://youtu.be/NBTij5eZnx4",
-        "vod": ""
-      },
-      "teamName": "Rocket League Varsity",
-      "clinched": "us",
-      "notes": "",
-      "event": "MHSEL Fall 2023 State Championships at Oakland University",
-      "game": "rocket-league",
-      "term": "fall",
-      "teamId": "t5",
-      "gameName": "Rocket League",
-      "forfeit": null,
-      "score": {
-        "us": 4,
-        "them": 1
-      },
-      "status": "final",
-      "result": "W",
-      "week": "Semifinal",
-      "season": "2023-24"
-    },
-    {
-      "id": "sXH5skx5S8zgYVJHUIjo",
-      "forfeit": null,
-      "status": "final",
-      "teamId": "t5",
-      "current": 6,
-      "gameName": "Rocket League",
-      "league": "MHSEL",
+      "source": {},
       "bestOf": 7,
-      "score": {
-        "us": 2,
-        "them": 4
-      },
-      "season": "2023-24",
-      "term": "fall",
-      "startsAt": "2023-12-09T16:00:00.000Z",
-      "stage": "playoffs",
+      "week": "State Final",
+      "event": "MHSEL Fall 2023 State Championship at Oakland University",
       "players": [
         {
           "name": "Kyle Greig",
@@ -3314,106 +3350,64 @@
         }
       ],
       "teamName": "Rocket League Varsity",
-      "event": "MHSEL Fall 2023 State Championship at Oakland University",
-      "week": "State Final",
       "perGame": false,
-      "clinched": "them",
-      "notes": "",
+      "status": "final",
       "updatedAt": "2026-10-05T20:41:32.639Z",
-      "level": "Varsity",
-      "games": [
-        {
-          "n": 1,
-          "us": 0,
-          "them": 0,
-          "winner": "us"
-        },
-        {
-          "n": 2,
-          "us": 0,
-          "them": 0,
-          "winner": "us"
-        },
-        {
-          "n": 3,
-          "us": 0,
-          "them": 0,
-          "winner": "them"
-        },
-        {
-          "n": 4,
-          "us": 0,
-          "them": 0,
-          "winner": "them"
-        },
-        {
-          "n": 5,
-          "us": 0,
-          "them": 0,
-          "winner": "them"
-        },
-        {
-          "n": 6,
-          "us": 0,
-          "them": 0,
-          "winner": "them"
-        }
-      ],
-      "opponent": {
-        "school": "Linden High School",
-        "abbr": "LIN",
-        "short": "",
-        "logo": "",
-        "team": "Linden High School"
-      },
-      "source": {},
+      "term": "fall",
       "game": "rocket-league",
-      "seriesOnly": true,
-      "stream": {
-        "live": "https://youtu.be/P6Rm-8SNoXU",
-        "vod": ""
-      },
-      "result": "L"
-    },
-    {
-      "id": "pv31338476c849446184",
-      "startsAt": "2023-12-09T18:00:00.000Z",
-      "event": "MHSEL Fall 2023",
-      "teamId": "t5",
-      "notes": "",
-      "forfeit": null,
       "score": {
         "us": 2,
         "them": 4
       },
+      "gameName": "Rocket League",
+      "clinched": "them",
+      "startsAt": "2023-12-09T16:00:00.000Z",
+      "current": 6,
+      "league": "MHSEL",
+      "forfeit": null,
+      "result": "L",
+      "opponent": {
+        "team": "Linden High School",
+        "school": "Linden High School",
+        "abbr": "LIN",
+        "logo": "",
+        "short": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "pv31338476c849446184",
+      "bestOf": 7,
+      "notes": "",
+      "term": "fall",
+      "teamId": "t5",
       "teamName": "Rocket League Varsity",
       "season": "2023-24",
       "opponent": {
         "school": "",
         "team": "LHS Rocket League Black",
-        "logo": "",
+        "abbr": "",
         "short": "",
-        "abbr": ""
+        "logo": ""
       },
-      "status": "final",
-      "result": "L",
-      "league": "MHSEL",
-      "bestOf": 7,
-      "players": [],
+      "game": "rocket-league",
+      "current": 6,
       "source": {
         "playvs": "31338476-c849-4461-845d-ec7897130c00"
       },
-      "gameName": "Rocket League",
-      "game": "rocket-league",
-      "term": "fall",
-      "clinched": "them",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "players": [],
       "stage": "playoffs",
-      "stream": {
-        "live": "",
-        "vod": ""
+      "score": {
+        "them": 4,
+        "us": 2
       },
+      "forfeit": null,
+      "league": "MHSEL",
+      "gameName": "Rocket League",
       "week": "",
-      "level": "Varsity",
+      "event": "MHSEL Fall 2023",
+      "result": "L",
       "games": [
         {
           "n": 1,
@@ -3452,27 +3446,43 @@
           "winner": "them"
         }
       ],
-      "current": 6,
-      "updatedAt": "2026-10-08T19:56:21.285Z"
+      "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "level": "Varsity",
+      "startsAt": "2023-12-09T18:00:00.000Z",
+      "clinched": "them"
     },
     {
       "id": "pv3f72b9d456f04832ad",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
       "current": 3,
-      "game": "splatoon",
-      "term": "spring",
-      "startsAt": "2024-02-20T21:00:00.000Z",
-      "teamId": "",
+      "teamName": "Splatoon 3 Varsity",
+      "week": "",
+      "league": "MHSEL",
+      "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
       "result": "L",
       "opponent": {
-        "team": "Huron Chiefs",
-        "short": "",
-        "school": "Huron High School",
         "logo": "",
-        "abbr": ""
+        "short": "",
+        "abbr": "",
+        "team": "Huron Chiefs",
+        "school": "Huron High School"
       },
-      "status": "final",
-      "teamName": "Splatoon 3 Varsity",
+      "notes": "",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "season": "2023-24",
+      "game": "splatoon",
+      "level": "Varsity",
+      "teamId": "",
+      "gameName": "Splatoon 3",
+      "event": "MHSEL Spring 2024",
+      "bestOf": 5,
       "games": [
         {
           "n": 1,
@@ -3511,9 +3521,17 @@
           }
         }
       ],
-      "level": "Varsity",
-      "season": "2023-24",
-      "week": "",
+      "score": {
+        "us": 0,
+        "them": 3
+      },
+      "stage": "regular",
+      "startsAt": "2024-02-20T21:00:00.000Z",
+      "clinched": "them",
+      "source": {
+        "playvs": "3f72b9d4-56f0-4832-ad7e-89f1e78eeb12"
+      },
+      "term": "spring",
       "players": [
         {
           "id": "p-25d442ad",
@@ -3546,42 +3564,41 @@
           "stats": {}
         }
       ],
-      "stage": "regular",
-      "gameName": "Splatoon 3",
-      "score": {
-        "them": 3,
-        "us": 0
-      },
-      "clinched": "them",
-      "notes": "",
-      "event": "MHSEL Spring 2024",
-      "source": {
-        "playvs": "3f72b9d4-56f0-4832-ad7e-89f1e78eeb12"
-      },
-      "bestOf": 5,
-      "league": "MHSEL",
-      "forfeit": null,
-      "stream": {
-        "vod": "",
-        "live": ""
-      }
+      "forfeit": null
     },
     {
       "id": "pvb8246e78dc0d4249ba",
-      "notes": "",
-      "season": "2023-24",
-      "forfeit": null,
+      "event": "MHSEL Spring 2024",
+      "league": "MHSEL",
+      "result": "W",
       "current": 3,
-      "gameName": "Overwatch 2",
-      "startsAt": "2024-02-21T21:00:00.000Z",
+      "forfeit": null,
+      "score": {
+        "us": 3,
+        "them": 0
+      },
+      "bestOf": 5,
+      "notes": "",
       "status": "final",
       "players": [],
-      "teamId": "",
-      "game": "overwatch",
-      "bestOf": 5,
-      "teamName": "Overwatch 2 Varsity",
+      "week": "",
+      "season": "2023-24",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "opponent": {
+        "school": "",
+        "team": "Blue Devils Overwatch Team 2",
+        "abbr": "",
+        "short": "",
+        "logo": ""
+      },
       "level": "Varsity",
-      "league": "MHSEL",
+      "clinched": "us",
+      "source": {
+        "playvs": "b8246e78-dc0d-4249-ba05-698f6cd8057d"
+      },
+      "term": "spring",
+      "game": "overwatch",
+      "startsAt": "2024-02-21T21:00:00.000Z",
       "games": [
         {
           "n": 1,
@@ -3602,95 +3619,34 @@
           "winner": "us"
         }
       ],
-      "result": "W",
+      "teamId": "",
+      "gameName": "Overwatch 2",
+      "stage": "regular",
       "stream": {
         "vod": "",
         "live": ""
       },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "clinched": "us",
-      "source": {
-        "playvs": "b8246e78-dc0d-4249-ba05-698f6cd8057d"
-      },
-      "term": "spring",
-      "event": "MHSEL Spring 2024",
-      "score": {
-        "us": 3,
-        "them": 0
-      },
-      "stage": "regular",
-      "opponent": {
-        "team": "Blue Devils Overwatch Team 2",
-        "logo": "",
-        "school": "",
-        "short": "",
-        "abbr": ""
-      },
-      "week": ""
+      "teamName": "Overwatch 2 Varsity"
     },
     {
       "id": "pve9c8f2beac8749bda6",
-      "result": "W",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "term": "spring",
       "source": {
         "playvs": "e9c8f2be-ac87-49bd-a6ad-2a234438b25e"
       },
-      "week": "",
-      "opponent": {
-        "team": "Lakeview Smash",
-        "logo": "",
-        "school": "Lakeview High School",
-        "abbr": "",
-        "short": ""
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "season": "2023-24",
+      "notes": "",
       "event": "MHSEL Spring 2024",
-      "clinched": "us",
       "score": {
         "us": 3,
         "them": 1
       },
+      "teamId": "t3",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
       "stage": "regular",
-      "current": 4,
-      "notes": "",
-      "forfeit": null,
-      "startsAt": "2024-02-21T21:00:00.000Z",
-      "teamName": "Smash Varsity",
-      "game": "smash",
-      "season": "2023-24",
-      "bestOf": 5,
-      "league": "MHSEL",
-      "gameName": "Super Smash Bros. Ultimate",
-      "players": [
-        {
-          "id": "p-348eb1ef",
-          "name": "Nicholas Cipolla",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "games": [
         {
           "n": 1,
@@ -3729,125 +3685,110 @@
           }
         }
       ],
-      "teamId": "t3",
+      "opponent": {
+        "school": "Lakeview High School",
+        "short": "",
+        "team": "Lakeview Smash",
+        "abbr": "",
+        "logo": ""
+      },
+      "league": "MHSEL",
+      "players": [
+        {
+          "id": "p-348eb1ef",
+          "name": "Nicholas Cipolla",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "startsAt": "2024-02-21T21:00:00.000Z",
+      "result": "W",
+      "clinched": "us",
+      "gameName": "Super Smash Bros. Ultimate",
       "level": "Varsity",
-      "status": "final"
+      "term": "spring",
+      "game": "smash",
+      "status": "final",
+      "teamName": "Smash Varsity",
+      "week": "",
+      "bestOf": 5,
+      "forfeit": null,
+      "current": 4
     },
     {
       "id": "pv48925159d3f44821ba",
-      "current": 1,
-      "startsAt": "2024-02-22T21:00:00.000Z",
-      "level": "Varsity",
-      "week": "",
-      "games": [],
-      "stage": "regular",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
+      "term": "spring",
+      "league": "MHSEL",
+      "forfeit": "them",
       "opponent": {
-        "team": "Tiger Claw Jaedyn",
-        "logo": "",
         "school": "",
+        "logo": "",
         "short": "",
+        "team": "Tiger Claw Jaedyn",
         "abbr": ""
       },
-      "term": "spring",
-      "game": "madden",
-      "teamName": "Madden NFL Madden JTROX",
-      "source": {
-        "playvs": "48925159-d3f4-4821-bacf-f9422fdc60b7"
-      },
-      "league": "MHSEL",
-      "players": [],
-      "bestOf": 3,
-      "gameName": "Madden NFL",
-      "result": "W",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "status": "final",
-      "clinched": "us",
-      "season": "2023-24",
       "score": {
         "us": 2,
         "them": 0
       },
-      "notes": "",
-      "forfeit": "them",
+      "stage": "regular",
+      "players": [],
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "status": "final",
+      "games": [],
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "event": "MHSEL Spring 2024",
+      "game": "madden",
+      "level": "Varsity",
+      "result": "W",
+      "teamName": "Madden NFL Madden JTROX",
       "teamId": "",
-      "event": "MHSEL Spring 2024"
+      "season": "2023-24",
+      "notes": "",
+      "bestOf": 3,
+      "startsAt": "2024-02-22T21:00:00.000Z",
+      "clinched": "us",
+      "week": "",
+      "source": {
+        "playvs": "48925159-d3f4-4821-bacf-f9422fdc60b7"
+      },
+      "current": 1,
+      "gameName": "Madden NFL"
     },
     {
       "id": "pv75adab7cc96449b498",
-      "score": {
-        "us": 3,
-        "them": 1
+      "level": "Varsity",
+      "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
       },
       "teamName": "Splatoon 3 Varsity",
-      "players": [
-        {
-          "id": "p-25d442ad",
-          "name": "Nathaniel Smith",
-          "tag": "SW-2221-7069-7622",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7b5cf8bf",
-          "name": "Austin Howe",
-          "tag": "3516-7033-9908",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-66fae53c",
-          "name": "Bo West",
-          "tag": "DeviousDawgs",
-          "private": false,
-          "stats": {}
-        },
-        {
-          "id": "p-cef94125",
-          "name": "Alexander Berry",
-          "tag": "Squish212",
-          "private": false,
-          "stats": {}
-        }
-      ],
-      "opponent": {
-        "logo": "",
-        "short": "",
-        "school": "Fremont High School",
-        "team": "FHS Splatoon1",
-        "abbr": ""
-      },
-      "teamId": "",
-      "event": "MHSEL Spring 2024",
-      "game": "splatoon",
       "term": "spring",
-      "notes": "",
-      "season": "2023-24",
-      "startsAt": "2024-02-27T21:00:00.000Z",
-      "week": "",
       "current": 4,
       "result": "W",
-      "status": "final",
-      "league": "MHSEL",
-      "bestOf": 5,
-      "forfeit": null,
-      "source": {
-        "playvs": "75adab7c-c964-49b4-98ec-0f309e527692"
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "gameName": "Splatoon 3",
-      "stage": "regular",
-      "level": "Varsity",
-      "clinched": "us",
+      "event": "MHSEL Spring 2024",
       "games": [
         {
           "n": 1,
@@ -3897,32 +3838,122 @@
             "p-cef94125": {}
           }
         }
+      ],
+      "score": {
+        "us": 3,
+        "them": 1
+      },
+      "stage": "regular",
+      "game": "splatoon",
+      "league": "MHSEL",
+      "opponent": {
+        "logo": "",
+        "school": "Fremont High School",
+        "abbr": "",
+        "team": "FHS Splatoon1",
+        "short": ""
+      },
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "gameName": "Splatoon 3",
+      "source": {
+        "playvs": "75adab7c-c964-49b4-98ec-0f309e527692"
+      },
+      "season": "2023-24",
+      "startsAt": "2024-02-27T21:00:00.000Z",
+      "clinched": "us",
+      "week": "",
+      "teamId": "",
+      "forfeit": null,
+      "bestOf": 5,
+      "notes": "",
+      "players": [
+        {
+          "id": "p-25d442ad",
+          "name": "Nathaniel Smith",
+          "tag": "SW-2221-7069-7622",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7b5cf8bf",
+          "name": "Austin Howe",
+          "tag": "3516-7033-9908",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-66fae53c",
+          "name": "Bo West",
+          "tag": "DeviousDawgs",
+          "private": false,
+          "stats": {}
+        },
+        {
+          "id": "p-cef94125",
+          "name": "Alexander Berry",
+          "tag": "Squish212",
+          "private": false,
+          "stats": {}
+        }
       ]
     },
     {
       "id": "pvf11d348514e14508bf",
-      "stage": "regular",
-      "score": {
-        "them": 0,
-        "us": 3
-      },
-      "week": "",
-      "gameName": "Super Smash Bros. Ultimate",
-      "event": "MHSEL Spring 2024",
-      "term": "spring",
       "source": {
         "playvs": "f11d3485-14e1-4508-bfea-607caed0ac87"
       },
-      "startsAt": "2024-02-29T20:00:11.000Z",
+      "notes": "",
+      "season": "2023-24",
+      "score": {
+        "us": 3,
+        "them": 0
+      },
+      "term": "spring",
+      "game": "smash",
+      "week": "",
       "stream": {
         "live": "",
         "vod": ""
       },
+      "event": "MHSEL Spring 2024",
+      "teamId": "t3",
+      "opponent": {
+        "short": "",
+        "abbr": "",
+        "logo": "",
+        "school": "Quincy High School",
+        "team": "Quincy Crushers"
+      },
       "result": "W",
-      "teamName": "Smash Varsity",
-      "league": "MHSEL",
-      "level": "Varsity",
-      "game": "smash",
+      "players": [
+        {
+          "id": "p-e6d4c255",
+          "name": "Zack Towne",
+          "tag": "Mof#11130",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "stage": "regular",
       "games": [
         {
           "n": 1,
@@ -3952,61 +3983,33 @@
           }
         }
       ],
-      "bestOf": 5,
+      "startsAt": "2024-02-29T20:00:11.000Z",
+      "league": "MHSEL",
       "clinched": "us",
-      "players": [
-        {
-          "id": "p-e6d4c255",
-          "name": "Zack Towne",
-          "tag": "Mof#11130",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
+      "gameName": "Super Smash Bros. Ultimate",
       "status": "final",
-      "teamId": "t3",
+      "teamName": "Smash Varsity",
       "updatedAt": "2026-10-08T19:56:21.285Z",
-      "current": 3,
+      "level": "Varsity",
       "forfeit": null,
-      "season": "2023-24",
-      "notes": "",
-      "opponent": {
-        "short": "",
-        "abbr": "",
-        "school": "Quincy High School",
-        "logo": "",
-        "team": "Quincy Crushers"
-      }
+      "current": 3,
+      "bestOf": 5
     },
     {
       "id": "pv2d05405fa43e4539b8",
-      "clinched": "us",
-      "game": "rocket-league",
-      "term": "spring",
-      "updatedAt": "2026-10-22T19:30:11.708Z",
-      "source": {
-        "playvs": "2d05405f-a43e-4539-b853-1c0faa3d555b"
+      "status": "final",
+      "stream": {
+        "vod": "",
+        "live": ""
       },
+      "notes": "",
       "gameName": "Rocket League",
-      "bestOf": 5,
+      "week": "",
+      "result": "W",
       "league": "MHSEL",
+      "forfeit": null,
+      "clinched": "us",
+      "startsAt": "2024-02-29T21:00:00.000Z",
       "players": [
         {
           "id": "p-a7fe3ce9",
@@ -4063,19 +4066,21 @@
           ]
         }
       ],
-      "perGame": true,
-      "notes": "",
-      "event": "MHSEL Spring 2024",
-      "current": 3,
-      "stream": {
-        "vod": "",
-        "live": ""
+      "source": {
+        "playvs": "2d05405f-a43e-4539-b853-1c0faa3d555b"
       },
-      "week": "",
+      "perGame": true,
+      "game": "rocket-league",
+      "current": 3,
+      "teamName": "Rocket League Varsity",
       "score": {
         "us": 3,
         "them": 0
       },
+      "stage": "regular",
+      "updatedAt": "2026-10-22T19:30:11.708Z",
+      "teamId": "t5",
+      "event": "MHSEL Spring 2024",
       "games": [
         {
           "n": 1,
@@ -4156,60 +4161,28 @@
           }
         }
       ],
-      "level": "Varsity",
-      "stage": "regular",
-      "teamId": "t5",
-      "forfeit": null,
-      "startsAt": "2024-02-29T21:00:00.000Z",
-      "status": "final",
-      "result": "W",
       "opponent": {
+        "school": "L'Anse Creuse High School - North",
+        "logo": "",
         "short": "",
         "abbr": "",
-        "school": "L'Anse Creuse High School - North",
-        "team": "North Stars",
-        "logo": ""
+        "team": "North Stars"
       },
       "season": "2023-24",
-      "teamName": "Rocket League Varsity"
+      "bestOf": 5,
+      "term": "spring",
+      "level": "Varsity"
     },
     {
       "id": "pvd5929c2f507a461d96",
-      "clinched": "us",
-      "season": "2023-24",
-      "term": "spring",
-      "score": {
-        "us": 2,
-        "them": 0
-      },
-      "stage": "regular",
-      "week": "",
-      "players": [
-        {
-          "id": "p-76fdf892",
-          "name": "Jack Tenbusch",
-          "tag": "JTR0X12308",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "event": "MHSEL Spring 2024",
-      "opponent": {
-        "short": "",
-        "school": "",
-        "abbr": "",
-        "logo": "",
-        "team": "North Huron Schools 1"
-      },
-      "forfeit": null,
-      "teamId": "",
-      "status": "final",
-      "current": 2,
-      "league": "MHSEL",
-      "bestOf": 3,
-      "gameName": "Madden NFL",
+      "level": "Varsity",
       "updatedAt": "2026-10-08T19:56:21.285Z",
+      "league": "MHSEL",
+      "result": "W",
+      "stage": "regular",
+      "term": "spring",
+      "game": "madden",
+      "status": "final",
       "games": [
         {
           "n": 1,
@@ -4230,38 +4203,51 @@
           }
         }
       ],
-      "level": "Varsity",
+      "bestOf": 3,
+      "week": "",
+      "opponent": {
+        "short": "",
+        "logo": "",
+        "abbr": "",
+        "school": "",
+        "team": "North Huron Schools 1"
+      },
+      "players": [
+        {
+          "id": "p-76fdf892",
+          "name": "Jack Tenbusch",
+          "tag": "JTR0X12308",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "event": "MHSEL Spring 2024",
       "source": {
         "playvs": "d5929c2f-507a-461d-96fe-99e0c49aab79"
       },
+      "startsAt": "2024-02-29T21:00:00.000Z",
+      "score": {
+        "us": 2,
+        "them": 0
+      },
+      "clinched": "us",
+      "season": "2023-24",
+      "gameName": "Madden NFL",
+      "forfeit": null,
+      "current": 2,
+      "teamId": "",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "result": "W",
-      "game": "madden",
       "teamName": "Madden NFL Madden JTROX",
-      "startsAt": "2024-02-29T21:00:00.000Z",
       "notes": ""
     },
     {
       "id": "pv918781aa51c641669c",
+      "teamId": "t5",
       "teamName": "Rocket League Varsity",
-      "updatedAt": "2026-10-22T19:30:11.708Z",
-      "current": 4,
-      "league": "MHSEL",
-      "opponent": {
-        "short": "",
-        "abbr": "",
-        "school": "",
-        "team": "LHS Rocket League Black",
-        "logo": ""
-      },
-      "bestOf": 5,
-      "source": {
-        "playvs": "918781aa-51c6-4166-9c72-af220311a35d"
-      },
-      "perGame": true,
       "players": [
         {
           "id": "p-a7fe3ce9",
@@ -4315,13 +4301,19 @@
           ]
         }
       ],
+      "season": "2023-24",
+      "bestOf": 5,
+      "forfeit": null,
       "stage": "regular",
-      "startsAt": "2024-02-29T22:00:03.000Z",
-      "level": "Varsity",
-      "stream": {
-        "live": "",
-        "vod": ""
+      "score": {
+        "us": 1,
+        "them": 3
       },
+      "term": "spring",
+      "source": {
+        "playvs": "918781aa-51c6-4166-9c72-af220311a35d"
+      },
+      "event": "MHSEL Spring 2024",
       "games": [
         {
           "n": 1,
@@ -4388,33 +4380,41 @@
           "winner": "them"
         }
       ],
-      "week": "",
-      "score": {
-        "us": 1,
-        "them": 3
+      "updatedAt": "2026-10-22T19:30:11.708Z",
+      "opponent": {
+        "logo": "",
+        "short": "",
+        "abbr": "",
+        "team": "LHS Rocket League Black",
+        "school": ""
       },
-      "event": "MHSEL Spring 2024",
-      "notes": "",
-      "teamId": "t5",
-      "forfeit": null,
-      "result": "L",
-      "clinched": "them",
-      "status": "final",
-      "season": "2023-24",
-      "term": "spring",
       "game": "rocket-league",
-      "gameName": "Rocket League"
+      "level": "Varsity",
+      "league": "MHSEL",
+      "notes": "",
+      "gameName": "Rocket League",
+      "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "current": 4,
+      "clinched": "them",
+      "startsAt": "2024-02-29T22:00:03.000Z",
+      "perGame": true,
+      "result": "L",
+      "week": ""
     },
     {
       "id": "pv48c976fb012e4dd1bb",
-      "teamName": "Splatoon 3 Varsity",
-      "opponent": {
-        "school": "Howell High School",
-        "team": "Octopus Offspring",
-        "logo": "",
-        "short": "",
-        "abbr": ""
+      "game": "splatoon",
+      "source": {
+        "playvs": "48c976fb-012e-4dd1-bbdd-9f9a2fbcd4a7"
       },
+      "forfeit": null,
+      "startsAt": "2024-03-05T21:00:00.000Z",
+      "clinched": "them",
+      "notes": "",
       "players": [
         {
           "id": "p-7b5cf8bf",
@@ -4447,11 +4447,36 @@
           "stats": {}
         }
       ],
+      "season": "2023-24",
+      "term": "spring",
+      "teamId": "",
+      "gameName": "Splatoon 3",
+      "bestOf": 5,
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "score": {
+        "us": 0,
+        "them": 3
+      },
       "stage": "regular",
+      "status": "final",
       "stream": {
         "vod": "",
         "live": ""
       },
+      "week": "",
+      "opponent": {
+        "team": "Octopus Offspring",
+        "abbr": "",
+        "logo": "",
+        "school": "Howell High School",
+        "short": ""
+      },
+      "result": "L",
+      "level": "Varsity",
+      "league": "MHSEL",
+      "current": 3,
+      "event": "MHSEL Spring 2024",
+      "teamName": "Splatoon 3 Varsity",
       "games": [
         {
           "n": 1,
@@ -4489,37 +4514,12 @@
             "p-66fae53c": {}
           }
         }
-      ],
-      "level": "Varsity",
-      "startsAt": "2024-03-05T21:00:00.000Z",
-      "current": 3,
-      "bestOf": 5,
-      "league": "MHSEL",
-      "source": {
-        "playvs": "48c976fb-012e-4dd1-bbdd-9f9a2fbcd4a7"
-      },
-      "forfeit": null,
-      "result": "L",
-      "status": "final",
-      "season": "2023-24",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "game": "splatoon",
-      "term": "spring",
-      "score": {
-        "them": 3,
-        "us": 0
-      },
-      "gameName": "Splatoon 3",
-      "week": "",
-      "event": "MHSEL Spring 2024",
-      "clinched": "them",
-      "notes": "",
-      "teamId": ""
+      ]
     },
     {
       "id": "pvd298f0e9f89e472588",
-      "level": "Varsity",
-      "term": "spring",
+      "stage": "regular",
+      "players": [],
       "games": [
         {
           "n": 1,
@@ -4540,65 +4540,61 @@
           "winner": "us"
         }
       ],
-      "current": 3,
-      "season": "2023-24",
-      "forfeit": null,
-      "gameName": "Overwatch 2",
+      "game": "overwatch",
+      "term": "spring",
       "week": "",
-      "players": [],
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "teamId": "",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "level": "Varsity",
+      "forfeit": null,
+      "current": 3,
+      "source": {
+        "playvs": "d298f0e9-f89e-4725-8882-cffa3fd986aa"
+      },
+      "season": "2023-24",
+      "gameName": "Overwatch 2",
+      "status": "final",
+      "bestOf": 5,
+      "notes": "",
+      "teamName": "Overwatch 2 Varsity",
+      "opponent": {
+        "abbr": "",
+        "logo": "",
+        "team": "Manistee Overwatch",
+        "short": "",
+        "school": ""
+      },
+      "event": "MHSEL Spring 2024",
       "startsAt": "2024-03-06T20:30:00.000Z",
       "league": "MHSEL",
-      "bestOf": 5,
-      "teamName": "Overwatch 2 Varsity",
-      "status": "final",
-      "teamId": "",
-      "notes": "",
       "score": {
         "us": 3,
         "them": 0
       },
-      "source": {
-        "playvs": "d298f0e9-f89e-4725-8882-cffa3fd986aa"
-      },
-      "stage": "regular",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "result": "W",
-      "game": "overwatch",
       "clinched": "us",
-      "event": "MHSEL Spring 2024",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "opponent": {
-        "team": "Manistee Overwatch",
-        "logo": "",
-        "short": "",
-        "school": "",
-        "abbr": ""
-      }
+      "result": "W"
     },
     {
       "id": "pv2716853eca7340f28e",
-      "players": [],
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
+      "result": "L",
       "clinched": "them",
-      "gameName": "Overwatch 2",
-      "source": {
-        "playvs": "2716853e-ca73-40f2-8edc-86df05dc3473"
+      "startsAt": "2024-03-06T21:00:00.000Z",
+      "game": "overwatch",
+      "status": "final",
+      "stream": {
+        "vod": "",
+        "live": ""
       },
-      "bestOf": 5,
+      "current": 3,
       "notes": "",
       "league": "MHSEL",
+      "gameName": "Overwatch 2",
+      "term": "spring",
       "event": "MHSEL Spring 2024",
-      "current": 3,
-      "score": {
-        "them": 3,
-        "us": 0
-      },
       "games": [
         {
           "n": 1,
@@ -4619,70 +4615,50 @@
           "winner": "them"
         }
       ],
-      "level": "Varsity",
-      "stage": "regular",
-      "forfeit": null,
-      "season": "2023-24",
-      "startsAt": "2024-03-06T21:00:00.000Z",
-      "status": "final",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "result": "L",
-      "week": "",
-      "teamId": "",
-      "term": "spring",
-      "game": "overwatch",
-      "teamName": "Overwatch 2 Varsity",
       "opponent": {
-        "team": "PRYME",
         "short": "",
         "logo": "",
         "school": "Utica High School",
-        "abbr": ""
-      }
+        "abbr": "",
+        "team": "PRYME"
+      },
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "source": {
+        "playvs": "2716853e-ca73-40f2-8edc-86df05dc3473"
+      },
+      "week": "",
+      "level": "Varsity",
+      "forfeit": null,
+      "bestOf": 5,
+      "teamId": "",
+      "players": [],
+      "stage": "regular",
+      "score": {
+        "us": 0,
+        "them": 3
+      },
+      "teamName": "Overwatch 2 Varsity",
+      "season": "2023-24"
     },
     {
       "id": "pv563625773dc343b0b6",
-      "opponent": {
-        "school": "",
-        "abbr": "",
-        "team": "IAmNumber1",
-        "logo": "",
-        "short": ""
+      "startsAt": "2024-03-07T21:00:00.000Z",
+      "clinched": "them",
+      "stage": "regular",
+      "score": {
+        "them": 2,
+        "us": 0
       },
-      "week": "",
-      "teamName": "Madden NFL Madden JTROX",
-      "bestOf": 3,
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "league": "MHSEL",
+      "game": "madden",
       "source": {
         "playvs": "56362577-3dc3-43b0-b6f3-e6623f6c1b79"
       },
-      "players": [
-        {
-          "id": "p-76fdf892",
-          "name": "Jack Tenbusch",
-          "tag": "JTR0X12308",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "score": {
-        "us": 0,
-        "them": 2
-      },
-      "current": 2,
-      "startsAt": "2024-03-07T21:00:00.000Z",
+      "gameName": "Madden NFL",
+      "level": "Varsity",
+      "bestOf": 3,
       "event": "MHSEL Spring 2024",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "notes": "",
-      "game": "madden",
-      "term": "spring",
-      "forfeit": null,
-      "stage": "regular",
+      "season": "2023-24",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "games": [
         {
           "n": 1,
@@ -4704,24 +4680,54 @@
         }
       ],
       "teamId": "",
-      "level": "Varsity",
-      "gameName": "Madden NFL",
+      "current": 2,
+      "term": "spring",
+      "forfeit": null,
       "result": "L",
+      "notes": "",
+      "players": [
+        {
+          "id": "p-76fdf892",
+          "name": "Jack Tenbusch",
+          "tag": "JTR0X12308",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "opponent": {
+        "abbr": "",
+        "school": "",
+        "team": "IAmNumber1",
+        "logo": "",
+        "short": ""
+      },
+      "week": "",
       "status": "final",
-      "clinched": "them",
-      "season": "2023-24"
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "teamName": "Madden NFL Madden JTROX",
+      "league": "MHSEL"
     },
     {
       "id": "pva07ee7f3f2d3421d81",
-      "term": "spring",
+      "clinched": "them",
+      "startsAt": "2024-03-12T18:30:00.000Z",
+      "season": "2023-24",
+      "opponent": {
+        "school": "Howell High School",
+        "short": "",
+        "team": "Howell Smash Green",
+        "logo": "",
+        "abbr": ""
+      },
+      "stage": "regular",
       "source": {
         "playvs": "a07ee7f3-f2d3-421d-811c-48263ecdc5ce"
       },
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "result": "L",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "games": [
         {
           "n": 1,
@@ -4760,32 +4766,26 @@
           }
         }
       ],
-      "level": "Varsity",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "opponent": {
-        "school": "Howell High School",
-        "abbr": "",
-        "logo": "",
-        "team": "Howell Smash Green",
-        "short": ""
+      "stream": {
+        "live": "",
+        "vod": ""
       },
-      "week": "",
-      "clinched": "them",
-      "notes": "",
-      "current": 4,
-      "score": {
-        "us": 1,
-        "them": 3
-      },
-      "forfeit": null,
-      "startsAt": "2024-03-12T18:30:00.000Z",
-      "stage": "regular",
-      "season": "2023-24",
+      "teamId": "t3",
       "teamName": "Smash Varsity",
-      "event": "MHSEL Spring 2024",
+      "level": "Varsity",
+      "gameName": "Super Smash Bros. Ultimate",
+      "forfeit": null,
+      "result": "L",
+      "current": 4,
+      "term": "spring",
       "game": "smash",
       "league": "MHSEL",
-      "bestOf": 5,
+      "notes": "",
+      "week": "",
+      "score": {
+        "them": 3,
+        "us": 1
+      },
       "players": [
         {
           "id": "p-5ecf28c2",
@@ -4812,29 +4812,82 @@
           "stats": {}
         }
       ],
-      "gameName": "Super Smash Bros. Ultimate",
-      "teamId": "t3",
-      "status": "final"
+      "bestOf": 5,
+      "status": "final",
+      "event": "MHSEL Spring 2024"
     },
     {
       "id": "pvf7fdf85969e94c788d",
-      "opponent": {
-        "abbr": "",
-        "school": "Fenton Senior High School",
-        "team": "FHS Tigers",
-        "logo": "",
-        "short": ""
+      "status": "final",
+      "score": {
+        "them": 0,
+        "us": 3
       },
+      "forfeit": null,
+      "current": 3,
+      "term": "spring",
+      "game": "splatoon",
+      "week": "",
+      "event": "MHSEL Spring 2024",
+      "bestOf": 5,
+      "players": [
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-66fae53c",
+          "name": "Bo West",
+          "tag": "DeviousDawgs",
+          "private": false,
+          "stats": {}
+        },
+        {
+          "id": "p-25d442ad",
+          "name": "Nathaniel Smith",
+          "tag": "SW-2221-7069-7622",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7b5cf8bf",
+          "name": "Austin Howe",
+          "tag": "3516-7033-9908",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "notes": "",
+      "result": "W",
+      "league": "MHSEL",
+      "teamName": "Splatoon 3 Varsity",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "level": "Varsity",
+      "gameName": "Splatoon 3",
+      "teamId": "",
+      "startsAt": "2024-03-12T20:00:00.000Z",
+      "clinched": "us",
       "source": {
         "playvs": "f7fdf859-69e9-4c78-8d8e-b6558c8e17c0"
       },
-      "stream": {
-        "vod": "",
-        "live": ""
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "opponent": {
+        "team": "FHS Tigers",
+        "school": "Fenton Senior High School",
+        "abbr": "",
+        "logo": "",
+        "short": ""
       },
-      "result": "W",
-      "notes": "",
-      "term": "spring",
+      "stage": "regular",
       "games": [
         {
           "n": 1,
@@ -4873,26 +4926,34 @@
           }
         }
       ],
-      "level": "Varsity",
-      "clinched": "us",
-      "week": "",
-      "forfeit": null,
+      "season": "2023-24"
+    },
+    {
+      "id": "pv3c41af6173674d0495",
       "season": "2023-24",
-      "startsAt": "2024-03-12T20:00:00.000Z",
-      "current": 3,
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "teamName": "Splatoon 3 Varsity",
+      "teamId": "t3",
       "score": {
         "us": 3,
-        "them": 0
+        "them": 1
       },
-      "teamId": "",
-      "status": "final",
       "stage": "regular",
-      "gameName": "Splatoon 3",
-      "league": "MHSEL",
-      "event": "MHSEL Spring 2024",
       "players": [
+        {
+          "id": "p-e6d4c255",
+          "name": "Zack Towne",
+          "tag": "Mof#11130",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
         {
           "id": "p-7d79ca92",
           "name": "Brandon Sommers",
@@ -4900,45 +4961,20 @@
           "private": false,
           "alum": true,
           "stats": {}
-        },
-        {
-          "id": "p-66fae53c",
-          "name": "Bo West",
-          "tag": "DeviousDawgs",
-          "private": false,
-          "stats": {}
-        },
-        {
-          "id": "p-25d442ad",
-          "name": "Nathaniel Smith",
-          "tag": "SW-2221-7069-7622",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7b5cf8bf",
-          "name": "Austin Howe",
-          "tag": "3516-7033-9908",
-          "private": false,
-          "alum": true,
-          "stats": {}
         }
       ],
+      "gameName": "Super Smash Bros. Ultimate",
+      "game": "smash",
+      "forfeit": null,
       "bestOf": 5,
-      "game": "splatoon"
-    },
-    {
-      "id": "pv3c41af6173674d0495",
-      "league": "MHSEL",
-      "bestOf": 5,
-      "clinched": "us",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "source": {
         "playvs": "3c41af61-7367-4d04-95e0-4a2ff2ef3ed3"
       },
-      "stage": "regular",
+      "clinched": "us",
+      "startsAt": "2024-03-13T20:00:00.000Z",
       "level": "Varsity",
-      "gameName": "Super Smash Bros. Ultimate",
+      "event": "MHSEL Spring 2024",
       "games": [
         {
           "n": 1,
@@ -4977,69 +5013,52 @@
           }
         }
       ],
-      "forfeit": null,
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "teamId": "t3",
-      "current": 4,
       "term": "spring",
-      "game": "smash",
-      "startsAt": "2024-03-13T20:00:00.000Z",
-      "season": "2023-24",
-      "week": "",
-      "score": {
-        "us": 3,
-        "them": 1
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "players": [
-        {
-          "id": "p-e6d4c255",
-          "name": "Zack Towne",
-          "tag": "Mof#11130",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
       "teamName": "Smash Varsity",
-      "event": "MHSEL Spring 2024",
-      "result": "W",
+      "league": "MHSEL",
       "notes": "",
+      "week": "",
+      "current": 4,
       "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "result": "W",
       "opponent": {
-        "abbr": "",
-        "school": "Portage Northern High School",
-        "short": "",
         "logo": "",
-        "team": "PNHS SSBU Orange"
+        "team": "PNHS SSBU Orange",
+        "abbr": "",
+        "short": "",
+        "school": "Portage Northern High School"
       }
     },
     {
       "id": "pv7d68bd7d82944f7ba3",
-      "current": 3,
-      "teamId": "",
-      "status": "final",
-      "clinched": "us",
+      "season": "2023-24",
+      "score": {
+        "them": 0,
+        "us": 3
+      },
       "stage": "regular",
+      "teamId": "",
+      "game": "overwatch",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "bestOf": 5,
+      "opponent": {
+        "team": "Valhalla Raiders",
+        "abbr": "",
+        "logo": "",
+        "school": "American International Academy High School/Middle School",
+        "short": ""
+      },
+      "term": "spring",
+      "level": "Varsity",
+      "teamName": "Overwatch 2 Varsity",
+      "forfeit": null,
+      "source": {
+        "playvs": "7d68bd7d-8294-4f7b-a390-8b0583a3b808"
+      },
       "games": [
         {
           "n": 1,
@@ -5060,101 +5079,45 @@
           "winner": "us"
         }
       ],
-      "level": "Varsity",
-      "result": "W",
-      "gameName": "Overwatch 2",
-      "players": [],
-      "season": "2023-24",
       "event": "MHSEL Spring 2024",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "notes": "",
-      "bestOf": 5,
-      "league": "MHSEL",
-      "opponent": {
-        "team": "Valhalla Raiders",
-        "logo": "",
-        "short": "",
-        "school": "American International Academy High School/Middle School",
-        "abbr": ""
-      },
-      "source": {
-        "playvs": "7d68bd7d-8294-4f7b-a390-8b0583a3b808"
-      },
-      "score": {
-        "us": 3,
-        "them": 0
-      },
-      "term": "spring",
-      "game": "overwatch",
-      "teamName": "Overwatch 2 Varsity",
+      "players": [],
+      "clinched": "us",
+      "startsAt": "2024-03-13T20:00:00.000Z",
       "week": "",
+      "league": "MHSEL",
+      "current": 3,
+      "notes": "",
+      "gameName": "Overwatch 2",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "forfeit": null,
-      "startsAt": "2024-03-13T20:00:00.000Z"
+      "status": "final",
+      "result": "W"
     },
     {
       "id": "pv490beaa02d7647b899",
-      "perGame": true,
-      "players": [
-        {
-          "id": "p-8a733446",
-          "name": "Troy Beaudoin",
-          "tag": "Tyro.",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "saves": 0,
-            "shots": 0
-          },
-          "games": [
-            1
-          ]
-        },
-        {
-          "id": "p-5310cd2b",
-          "name": "Christian Gatien",
-          "tag": "SsnowyGG",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "saves": 0,
-            "shots": 0
-          },
-          "games": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "id": "p-61bdc66e",
-          "name": "Fred Nikitin",
-          "tag": "Stupid Nonsense",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 0,
-            "assists": 0,
-            "saves": 5,
-            "shots": 0
-          },
-          "games": [
-            1,
-            2,
-            3
-          ]
-        }
-      ],
       "teamId": "t5",
-      "level": "Varsity",
-      "startsAt": "2024-03-14T20:00:00.000Z",
+      "season": "2023-24",
+      "game": "rocket-league",
+      "opponent": {
+        "short": "",
+        "abbr": "",
+        "school": "Novi High School",
+        "team": "Novi Wildcats Varsity",
+        "logo": ""
+      },
+      "bestOf": 5,
+      "source": {
+        "playvs": "490beaa0-2d76-47b8-99e2-56dffc3fb5a4"
+      },
+      "teamName": "Rocket League Varsity",
+      "notes": "",
+      "current": 3,
+      "perGame": true,
+      "term": "spring",
+      "league": "MHSEL",
+      "event": "MHSEL Spring 2024",
       "games": [
         {
           "n": 1,
@@ -5223,44 +5186,113 @@
           }
         }
       ],
-      "stage": "regular",
-      "season": "2023-24",
-      "teamName": "Rocket League Varsity",
-      "current": 3,
-      "result": "L",
-      "opponent": {
-        "logo": "",
-        "short": "",
-        "team": "Novi Wildcats Varsity",
-        "abbr": "",
-        "school": "Novi High School"
-      },
-      "status": "final",
-      "game": "rocket-league",
-      "term": "spring",
-      "updatedAt": "2026-10-22T19:30:11.708Z",
-      "source": {
-        "playvs": "490beaa0-2d76-47b8-99e2-56dffc3fb5a4"
-      },
-      "forfeit": null,
-      "league": "MHSEL",
+      "players": [
+        {
+          "id": "p-8a733446",
+          "name": "Troy Beaudoin",
+          "tag": "Tyro.",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "saves": 0,
+            "shots": 0
+          },
+          "games": [
+            1
+          ]
+        },
+        {
+          "id": "p-5310cd2b",
+          "name": "Christian Gatien",
+          "tag": "SsnowyGG",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "saves": 0,
+            "shots": 0
+          },
+          "games": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "p-61bdc66e",
+          "name": "Fred Nikitin",
+          "tag": "Stupid Nonsense",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "saves": 5,
+            "shots": 0
+          },
+          "games": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "startsAt": "2024-03-14T20:00:00.000Z",
       "clinched": "them",
-      "bestOf": 5,
+      "forfeit": null,
+      "week": "",
+      "level": "Varsity",
+      "updatedAt": "2026-10-22T19:30:11.708Z",
+      "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
       "gameName": "Rocket League",
       "score": {
         "them": 3,
         "us": 0
       },
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "notes": "",
-      "week": "",
-      "event": "MHSEL Spring 2024"
+      "stage": "regular",
+      "result": "L"
     },
     {
       "id": "pvba4b506e025e468ca5",
+      "event": "MHSEL Spring 2024",
+      "gameName": "Madden NFL",
+      "league": "MHSEL",
+      "result": "L",
+      "teamName": "Madden NFL Madden JTROX",
+      "score": {
+        "them": 2,
+        "us": 0
+      },
+      "bestOf": 3,
+      "opponent": {
+        "short": "",
+        "school": "Coopersville High School",
+        "logo": "",
+        "abbr": "",
+        "team": "CAPSMADDEN"
+      },
+      "notes": "",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "status": "final",
+      "clinched": "them",
+      "startsAt": "2024-03-14T20:00:00.000Z",
+      "week": "",
+      "season": "2023-24",
+      "level": "Varsity",
+      "current": 2,
+      "forfeit": null,
+      "source": {
+        "playvs": "ba4b506e-025e-468c-a545-05ccf862c6fe"
+      },
+      "term": "spring",
+      "game": "madden",
       "games": [
         {
           "n": 1,
@@ -5281,35 +5313,11 @@
           }
         }
       ],
-      "level": "Varsity",
-      "clinched": "them",
-      "season": "2023-24",
-      "league": "MHSEL",
-      "bestOf": 3,
-      "game": "madden",
-      "notes": "",
       "teamId": "",
-      "status": "final",
-      "opponent": {
-        "short": "",
-        "abbr": "",
-        "school": "Coopersville High School",
-        "logo": "",
-        "team": "CAPSMADDEN"
-      },
-      "source": {
-        "playvs": "ba4b506e-025e-468c-a545-05ccf862c6fe"
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
       "stage": "regular",
-      "result": "L",
       "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "score": {
-        "us": 0,
-        "them": 2
+        "vod": "",
+        "live": ""
       },
       "players": [
         {
@@ -5320,69 +5328,116 @@
           "alum": true,
           "stats": {}
         }
-      ],
-      "event": "MHSEL Spring 2024",
-      "gameName": "Madden NFL",
-      "week": "",
-      "current": 2,
-      "forfeit": null,
-      "startsAt": "2024-03-14T20:00:00.000Z",
-      "term": "spring",
-      "teamName": "Madden NFL Madden JTROX"
+      ]
     },
     {
       "id": "pv54c8f0e08d7b4a0593",
-      "teamId": "t5",
-      "startsAt": "2024-03-15T20:00:09.000Z",
-      "term": "spring",
-      "game": "rocket-league",
-      "status": "final",
-      "event": "MHSEL Spring 2024",
-      "notes": "",
-      "week": "",
-      "result": "L",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "opponent": {
-        "logo": "",
-        "short": "",
-        "team": "DCC Varsity",
-        "school": "Detroit Catholic Central High School",
-        "abbr": ""
-      },
-      "score": {
-        "them": 3,
-        "us": 0
-      },
-      "forfeit": "us",
-      "season": "2023-24",
-      "teamName": "Rocket League Varsity",
-      "clinched": "them",
-      "stage": "regular",
-      "games": [],
       "current": 1,
-      "level": "Varsity",
-      "bestOf": 5,
-      "gameName": "Rocket League",
-      "league": "MHSEL",
       "source": {
         "playvs": "54c8f0e0-8d7b-4a05-93d8-b60c65e74fe3"
       },
+      "games": [],
+      "gameName": "Rocket League",
+      "event": "MHSEL Spring 2024",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "level": "Varsity",
+      "week": "",
+      "teamId": "t5",
+      "season": "2023-24",
+      "startsAt": "2024-03-15T20:00:09.000Z",
+      "clinched": "them",
+      "bestOf": 5,
+      "score": {
+        "us": 0,
+        "them": 3
+      },
+      "stage": "regular",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "players": []
+      "teamName": "Rocket League Varsity",
+      "status": "final",
+      "term": "spring",
+      "result": "L",
+      "league": "MHSEL",
+      "notes": "",
+      "game": "rocket-league",
+      "players": [],
+      "opponent": {
+        "school": "Detroit Catholic Central High School",
+        "logo": "",
+        "team": "DCC Varsity",
+        "short": "",
+        "abbr": ""
+      },
+      "forfeit": "us"
     },
     {
       "id": "pv0cda86a611534beb94",
-      "gameName": "Splatoon 3",
-      "current": 4,
-      "game": "splatoon",
+      "forfeit": null,
+      "notes": "",
+      "teamName": "Splatoon 3 Varsity",
+      "players": [
+        {
+          "id": "p-7b5cf8bf",
+          "name": "Austin Howe",
+          "tag": "3516-7033-9908",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-25d442ad",
+          "name": "Nathaniel Smith",
+          "tag": "SW-2221-7069-7622",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-66fae53c",
+          "name": "Bo West",
+          "tag": "DeviousDawgs",
+          "private": false,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "league": "MHSEL",
       "term": "spring",
-      "clinched": "them",
-      "teamId": "",
       "result": "L",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
       "status": "final",
+      "opponent": {
+        "short": "",
+        "school": "Manistee High School",
+        "logo": "",
+        "abbr": "",
+        "team": "Squirt Squad"
+      },
+      "game": "splatoon",
+      "gameName": "Splatoon 3",
+      "bestOf": 5,
+      "teamId": "",
+      "season": "2023-24",
+      "score": {
+        "us": 1,
+        "them": 3
+      },
+      "stage": "regular",
+      "clinched": "them",
+      "startsAt": "2024-03-19T20:00:00.000Z",
       "games": [
         {
           "n": 1,
@@ -5433,106 +5488,36 @@
           }
         }
       ],
-      "level": "Varsity",
-      "season": "2023-24",
-      "week": "",
-      "stage": "regular",
-      "players": [
-        {
-          "id": "p-7b5cf8bf",
-          "name": "Austin Howe",
-          "tag": "3516-7033-9908",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-25d442ad",
-          "name": "Nathaniel Smith",
-          "tag": "SW-2221-7069-7622",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-66fae53c",
-          "name": "Bo West",
-          "tag": "DeviousDawgs",
-          "private": false,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "startsAt": "2024-03-19T20:00:00.000Z",
-      "score": {
-        "us": 1,
-        "them": 3
-      },
-      "notes": "",
       "event": "MHSEL Spring 2024",
+      "week": "",
       "source": {
         "playvs": "0cda86a6-1153-4beb-948f-292d67e16b23"
       },
-      "bestOf": 5,
-      "league": "MHSEL",
-      "opponent": {
-        "short": "",
-        "team": "Squirt Squad",
-        "logo": "",
-        "abbr": "",
-        "school": "Manistee High School"
-      },
       "updatedAt": "2026-10-08T19:56:21.285Z",
-      "teamName": "Splatoon 3 Varsity",
-      "forfeit": null,
-      "stream": {
-        "vod": "",
-        "live": ""
-      }
+      "level": "Varsity",
+      "current": 4
     },
     {
       "id": "pv0cb3fc53ef4b4b20b1",
-      "bestOf": 5,
-      "event": "MHSEL Spring 2024",
-      "league": "MHSEL",
-      "source": {
-        "playvs": "0cb3fc53-ef4b-4b20-b143-e4b205fa651a"
-      },
-      "startsAt": "2024-03-20T20:00:00.000Z",
-      "notes": "",
+      "season": "2023-24",
       "score": {
         "them": 1,
         "us": 3
       },
-      "forfeit": null,
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "opponent": {
-        "team": "DCC Varsity",
-        "short": "",
-        "school": "Detroit Catholic Central High School",
-        "logo": "",
-        "abbr": ""
-      },
-      "teamName": "Overwatch 2 Varsity",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "teamId": "",
-      "gameName": "Overwatch 2",
-      "players": [],
-      "clinched": "us",
-      "game": "overwatch",
-      "term": "spring",
-      "current": 4,
       "stage": "regular",
+      "teamId": "",
+      "players": [],
+      "bestOf": 5,
+      "clinched": "us",
+      "startsAt": "2024-03-20T20:00:00.000Z",
+      "forfeit": null,
+      "level": "Varsity",
+      "week": "",
+      "source": {
+        "playvs": "0cb3fc53-ef4b-4b20-b143-e4b205fa651a"
+      },
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "event": "MHSEL Spring 2024",
       "games": [
         {
           "n": 1,
@@ -5559,16 +5544,48 @@
           "winner": "us"
         }
       ],
-      "season": "2023-24",
-      "week": "",
-      "level": "Varsity",
+      "gameName": "Overwatch 2",
+      "opponent": {
+        "short": "",
+        "school": "Detroit Catholic Central High School",
+        "logo": "",
+        "abbr": "",
+        "team": "DCC Varsity"
+      },
+      "term": "spring",
+      "league": "MHSEL",
+      "notes": "",
+      "current": 4,
+      "game": "overwatch",
       "status": "final",
-      "result": "W"
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "result": "W",
+      "teamName": "Overwatch 2 Varsity"
     },
     {
       "id": "pvded7a18706eb4b1caf",
-      "forfeit": null,
-      "current": 4,
+      "source": {
+        "playvs": "ded7a187-06eb-4b1c-af04-64d59a8de2be"
+      },
+      "season": "2023-24",
+      "notes": "",
+      "event": "MHSEL Spring 2024",
+      "score": {
+        "them": 1,
+        "us": 3
+      },
+      "teamId": "t3",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "startsAt": "2024-03-20T20:00:00.000Z",
+      "stage": "regular",
+      "clinched": "us",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "games": [
         {
           "n": 1,
@@ -5607,11 +5624,20 @@
           }
         }
       ],
-      "gameName": "Super Smash Bros. Ultimate",
-      "level": "Varsity",
-      "startsAt": "2024-03-20T20:00:00.000Z",
+      "forfeit": null,
+      "current": 4,
+      "league": "MHSEL",
+      "opponent": {
+        "school": "Williamston High School",
+        "logo": "",
+        "abbr": "",
+        "short": "",
+        "team": "TED Talk"
+      },
+      "result": "W",
       "term": "spring",
-      "notes": "",
+      "game": "smash",
+      "level": "Varsity",
       "players": [
         {
           "id": "p-b22687a0",
@@ -5638,170 +5664,92 @@
           "stats": {}
         }
       ],
-      "result": "W",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "week": "",
       "teamName": "Smash Varsity",
-      "source": {
-        "playvs": "ded7a187-06eb-4b1c-af04-64d59a8de2be"
-      },
-      "event": "MHSEL Spring 2024",
-      "teamId": "t3",
       "status": "final",
       "bestOf": 5,
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "score": {
-        "us": 3,
-        "them": 1
-      },
-      "league": "MHSEL",
-      "clinched": "us",
-      "stage": "regular",
-      "season": "2023-24",
-      "game": "smash",
-      "opponent": {
-        "school": "Williamston High School",
-        "abbr": "",
-        "short": "",
-        "team": "TED Talk",
-        "logo": ""
-      }
+      "gameName": "Super Smash Bros. Ultimate",
+      "week": ""
     },
     {
       "id": "pv2d76065082104e0588",
-      "bestOf": 3,
-      "league": "MHSEL",
+      "startsAt": "2024-03-21T20:00:00.000Z",
+      "clinched": "us",
+      "game": "madden",
       "source": {
         "playvs": "2d760650-8210-4e05-8881-cb931427f212"
       },
+      "notes": "",
+      "season": "2023-24",
+      "term": "spring",
+      "teamId": "",
       "players": [],
       "gameName": "Madden NFL",
-      "current": 1,
-      "clinched": "us",
-      "stage": "regular",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "games": [],
       "updatedAt": "2026-10-08T19:56:21.285Z",
-      "level": "Varsity",
-      "opponent": {
-        "school": "Whitehall Senior High School",
-        "team": "Whitehall eVikings",
-        "logo": "",
-        "short": "",
-        "abbr": ""
-      },
+      "bestOf": 3,
+      "forfeit": "them",
+      "current": 1,
+      "stage": "regular",
       "score": {
         "us": 2,
         "them": 0
       },
       "week": "",
-      "teamName": "Madden NFL Madden JTROX",
-      "event": "MHSEL Spring 2024",
-      "forfeit": "them",
-      "teamId": "",
-      "notes": "",
-      "result": "W",
-      "status": "final",
-      "startsAt": "2024-03-21T20:00:00.000Z",
-      "season": "2023-24",
-      "term": "spring",
-      "game": "madden"
-    },
-    {
-      "id": "pvfc90ca087c3241bd86",
-      "opponent": {
-        "school": "Big Bay De Noc School",
-        "abbr": "",
-        "short": "",
-        "logo": "",
-        "team": "Bear Bytes"
-      },
-      "event": "MHSEL Spring 2024",
-      "score": {
-        "them": 0,
-        "us": 3
-      },
-      "game": "rocket-league",
-      "stage": "regular",
       "stream": {
         "live": "",
         "vod": ""
       },
+      "status": "final",
       "result": "W",
-      "clinched": "us",
+      "opponent": {
+        "short": "",
+        "school": "Whitehall Senior High School",
+        "logo": "",
+        "team": "Whitehall eVikings",
+        "abbr": ""
+      },
+      "level": "Varsity",
+      "teamName": "Madden NFL Madden JTROX",
+      "league": "MHSEL",
+      "games": [],
+      "event": "MHSEL Spring 2024"
+    },
+    {
+      "id": "pvfc90ca087c3241bd86",
+      "season": "2023-24",
       "updatedAt": "2026-10-22T19:30:11.708Z",
+      "event": "MHSEL Spring 2024",
+      "score": {
+        "us": 3,
+        "them": 0
+      },
       "source": {
         "playvs": "fc90ca08-7c32-41bd-8634-2d5c562736bf"
       },
-      "perGame": true,
-      "bestOf": 5,
-      "term": "spring",
-      "teamName": "Rocket League Varsity",
+      "teamId": "t5",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "notes": "",
+      "clinched": "us",
       "league": "MHSEL",
-      "players": [
-        {
-          "id": "p-88ef0aea",
-          "name": "Kyle Greig",
-          "tag": "Ksquiggly.RL",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 2,
-            "assists": 9,
-            "saves": 2,
-            "shots": 10
-          },
-          "games": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "id": "p-8a733446",
-          "name": "Troy Beaudoin",
-          "tag": "Tyro.",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 10,
-            "assists": 0,
-            "saves": 2,
-            "shots": 21
-          },
-          "games": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "id": "p-61bdc66e",
-          "name": "Fred Nikitin",
-          "tag": "Stupid Nonsense",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 3,
-            "assists": 1,
-            "saves": 0,
-            "shots": 6
-          },
-          "games": [
-            1,
-            2,
-            3
-          ]
-        }
-      ],
       "level": "Varsity",
-      "status": "final",
+      "game": "rocket-league",
+      "term": "spring",
+      "forfeit": null,
+      "startsAt": "2024-03-21T20:00:00.000Z",
+      "current": 3,
+      "result": "W",
+      "opponent": {
+        "logo": "",
+        "abbr": "",
+        "team": "Bear Bytes",
+        "school": "Big Bay De Noc School",
+        "short": ""
+      },
+      "week": "",
+      "stage": "regular",
+      "bestOf": 5,
       "games": [
         {
           "n": 1,
@@ -5882,43 +5830,136 @@
           }
         }
       ],
-      "week": "",
-      "startsAt": "2024-03-21T20:00:00.000Z",
-      "teamId": "t5",
-      "current": 3,
+      "teamName": "Rocket League Varsity",
+      "players": [
+        {
+          "id": "p-88ef0aea",
+          "name": "Kyle Greig",
+          "tag": "Ksquiggly.RL",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 2,
+            "assists": 9,
+            "saves": 2,
+            "shots": 10
+          },
+          "games": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "p-8a733446",
+          "name": "Troy Beaudoin",
+          "tag": "Tyro.",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 10,
+            "assists": 0,
+            "saves": 2,
+            "shots": 21
+          },
+          "games": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "p-61bdc66e",
+          "name": "Fred Nikitin",
+          "tag": "Stupid Nonsense",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 3,
+            "assists": 1,
+            "saves": 0,
+            "shots": 6
+          },
+          "games": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "perGame": true,
       "gameName": "Rocket League",
-      "notes": "",
-      "forfeit": null,
-      "season": "2023-24"
+      "status": "final"
     },
     {
       "id": "pv631b45519dba4a9188",
+      "forfeit": null,
+      "opponent": {
+        "team": "THS Splatoon",
+        "abbr": "",
+        "logo": "",
+        "short": "",
+        "school": ""
+      },
+      "players": [
+        {
+          "id": "p-7b5cf8bf",
+          "name": "Austin Howe",
+          "tag": "3516-7033-9908",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-25d442ad",
+          "name": "Nathaniel Smith",
+          "tag": "SW-2221-7069-7622",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-66fae53c",
+          "name": "Bo West",
+          "tag": "DeviousDawgs",
+          "private": false,
+          "stats": {}
+        }
+      ],
+      "notes": "",
+      "league": "MHSEL",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "week": "",
+      "result": "W",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "forfeit": null,
+      "status": "final",
       "teamName": "Splatoon 3 Varsity",
-      "opponent": {
-        "school": "",
-        "abbr": "",
-        "team": "THS Splatoon",
-        "logo": "",
-        "short": ""
-      },
-      "source": {
-        "playvs": "631b4551-9dba-4a91-88dc-5eed851d2958"
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "bestOf": 5,
-      "notes": "",
-      "league": "MHSEL",
-      "event": "MHSEL Spring 2024",
-      "startsAt": "2024-04-02T20:00:00.000Z",
       "score": {
-        "us": 3,
-        "them": 0
+        "them": 0,
+        "us": 3
       },
+      "stage": "regular",
+      "term": "spring",
+      "bestOf": 5,
+      "season": "2023-24",
+      "clinched": "us",
+      "startsAt": "2024-04-02T20:00:00.000Z",
+      "teamId": "",
+      "level": "Varsity",
+      "game": "splatoon",
+      "gameName": "Splatoon 3",
+      "current": 3,
       "games": [
         {
           "n": 1,
@@ -5957,110 +5998,17 @@
           }
         }
       ],
-      "players": [
-        {
-          "id": "p-7b5cf8bf",
-          "name": "Austin Howe",
-          "tag": "3516-7033-9908",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-25d442ad",
-          "name": "Nathaniel Smith",
-          "tag": "SW-2221-7069-7622",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-66fae53c",
-          "name": "Bo West",
-          "tag": "DeviousDawgs",
-          "private": false,
-          "stats": {}
-        }
-      ],
-      "level": "Varsity",
-      "stage": "regular",
-      "season": "2023-24",
-      "status": "final",
-      "result": "W",
-      "week": "",
-      "teamId": "",
-      "game": "splatoon",
-      "term": "spring",
-      "clinched": "us",
-      "current": 3,
-      "gameName": "Splatoon 3"
+      "source": {
+        "playvs": "631b4551-9dba-4a91-88dc-5eed851d2958"
+      },
+      "event": "MHSEL Spring 2024"
     },
     {
       "id": "pv562001ed85594aecbf",
-      "startsAt": "2024-04-03T20:00:00.000Z",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
       "source": {
         "playvs": "562001ed-8559-4aec-bfdf-4624d18be9df"
       },
-      "current": 4,
-      "league": "MHSEL",
-      "bestOf": 5,
-      "teamName": "Smash Varsity",
-      "score": {
-        "them": 3,
-        "us": 1
-      },
-      "opponent": {
-        "logo": "",
-        "team": "Charging Rams- Varsity Smash",
-        "school": "",
-        "abbr": "",
-        "short": ""
-      },
-      "players": [
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-348eb1ef",
-          "name": "Nicholas Cipolla",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "notes": "",
-      "event": "MHSEL Spring 2024",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
       "game": "smash",
-      "term": "spring",
-      "gameName": "Super Smash Bros. Ultimate",
-      "level": "Varsity",
       "games": [
         {
           "n": 1,
@@ -6100,31 +6048,95 @@
         }
       ],
       "clinched": "them",
+      "startsAt": "2024-04-03T20:00:00.000Z",
+      "event": "MHSEL Spring 2024",
+      "level": "Varsity",
+      "term": "spring",
       "teamId": "t3",
-      "stage": "regular",
-      "forfeit": null,
-      "result": "L",
-      "status": "final",
       "season": "2023-24",
-      "week": ""
-    },
-    {
-      "id": "pvfaa551dc4d5a411f92",
-      "notes": "",
-      "current": 5,
-      "clinched": "us",
+      "players": [
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-348eb1ef",
+          "name": "Nicholas Cipolla",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "gameName": "Super Smash Bros. Ultimate",
+      "bestOf": 5,
+      "stage": "regular",
+      "score": {
+        "us": 1,
+        "them": 3
+      },
       "forfeit": null,
+      "week": "",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "result": "W",
-      "players": [],
+      "status": "final",
+      "current": 4,
+      "opponent": {
+        "abbr": "",
+        "short": "",
+        "team": "Charging Rams- Varsity Smash",
+        "school": "",
+        "logo": ""
+      },
+      "result": "L",
+      "teamName": "Smash Varsity",
+      "league": "MHSEL",
+      "notes": ""
+    },
+    {
+      "id": "pvfaa551dc4d5a411f92",
+      "teamName": "Overwatch 2 Varsity",
       "source": {
         "playvs": "faa551dc-4d5a-411f-92ef-b5d978e45f8f"
       },
+      "season": "2023-24",
+      "gameName": "Overwatch 2",
+      "notes": "",
+      "event": "MHSEL Spring 2024",
+      "startsAt": "2024-04-03T20:00:00.000Z",
+      "clinched": "us",
+      "teamId": "",
+      "opponent": {
+        "short": "",
+        "abbr": "",
+        "logo": "",
+        "school": "Linden High School",
+        "team": "Linden Overwatch"
+      },
+      "score": {
+        "us": 3,
+        "them": 2
+      },
       "updatedAt": "2026-10-08T19:56:21.285Z",
-      "game": "overwatch",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
       "games": [
         {
           "n": 1,
@@ -6157,35 +6169,45 @@
           "winner": "us"
         }
       ],
-      "level": "Varsity",
-      "opponent": {
-        "logo": "",
-        "team": "Linden Overwatch",
-        "short": "",
-        "abbr": "",
-        "school": "Linden High School"
-      },
-      "bestOf": 5,
+      "stage": "regular",
+      "players": [],
       "league": "MHSEL",
-      "teamId": "",
-      "gameName": "Overwatch 2",
-      "status": "final",
-      "startsAt": "2024-04-03T20:00:00.000Z",
-      "term": "spring",
-      "event": "MHSEL Spring 2024",
+      "result": "W",
       "week": "",
-      "teamName": "Overwatch 2 Varsity",
-      "score": {
-        "us": 3,
-        "them": 2
-      },
-      "season": "2023-24",
-      "stage": "regular"
+      "status": "final",
+      "level": "Varsity",
+      "bestOf": 5,
+      "game": "overwatch",
+      "term": "spring",
+      "current": 5,
+      "forfeit": null
     },
     {
       "id": "pv0f551fcd16cf493995",
+      "term": "spring",
+      "source": {
+        "playvs": "0f551fcd-16cf-4939-9516-e5b08ce39bcb"
+      },
+      "teamName": "Rocket League Varsity",
+      "game": "rocket-league",
+      "perGame": true,
+      "opponent": {
+        "school": "Rochester Adams High School",
+        "short": "",
+        "logo": "",
+        "abbr": "",
+        "team": "Rochester Adams RL"
+      },
+      "bestOf": 5,
+      "season": "2023-24",
+      "current": 3,
+      "teamId": "t5",
       "notes": "",
-      "event": "MHSEL Spring 2024",
+      "result": "W",
+      "forfeit": null,
+      "level": "Varsity",
+      "updatedAt": "2026-10-22T19:30:11.708Z",
+      "gameName": "Rocket League",
       "players": [
         {
           "id": "p-a7fe3ce9",
@@ -6242,40 +6264,12 @@
           ]
         }
       ],
-      "perGame": true,
-      "startsAt": "2024-04-04T20:00:00.000Z",
+      "event": "MHSEL Spring 2024",
+      "status": "final",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "week": "",
-      "score": {
-        "us": 3,
-        "them": 0
-      },
-      "term": "spring",
-      "game": "rocket-league",
-      "source": {
-        "playvs": "0f551fcd-16cf-4939-9516-e5b08ce39bcb"
-      },
-      "bestOf": 5,
-      "updatedAt": "2026-10-22T19:30:11.708Z",
-      "league": "MHSEL",
-      "teamName": "Rocket League Varsity",
-      "opponent": {
-        "logo": "",
-        "team": "Rochester Adams RL",
-        "abbr": "",
-        "school": "Rochester Adams High School",
-        "short": ""
-      },
-      "current": 3,
-      "status": "final",
-      "forfeit": null,
-      "result": "W",
-      "clinched": "us",
-      "gameName": "Rocket League",
-      "season": "2023-24",
       "games": [
         {
           "n": 1,
@@ -6356,25 +6350,19 @@
           }
         }
       ],
-      "level": "Varsity",
+      "score": {
+        "them": 0,
+        "us": 3
+      },
       "stage": "regular",
-      "teamId": "t5"
+      "week": "",
+      "clinched": "us",
+      "startsAt": "2024-04-04T20:00:00.000Z",
+      "league": "MHSEL"
     },
     {
       "id": "pv614505dc0c1a474aaf",
-      "season": "2023-24",
-      "week": "",
-      "status": "final",
-      "teamName": "Smash Varsity",
-      "current": 3,
-      "result": "L",
-      "opponent": {
-        "abbr": "",
-        "short": "",
-        "logo": "",
-        "school": "",
-        "team": "Warrior Purple SSBU"
-      },
+      "updatedAt": "2026-10-08T19:56:21.285Z",
       "players": [
         {
           "id": "p-5ecf28c2",
@@ -6401,8 +6389,28 @@
           "stats": {}
         }
       ],
-      "teamId": "t3",
+      "result": "L",
+      "teamName": "Smash Varsity",
       "stage": "regular",
+      "score": {
+        "them": 3,
+        "us": 0
+      },
+      "forfeit": null,
+      "game": "smash",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "status": "final",
+      "level": "Varsity",
+      "opponent": {
+        "short": "",
+        "logo": "",
+        "abbr": "",
+        "school": "",
+        "team": "Warrior Purple SSBU"
+      },
       "games": [
         {
           "n": 1,
@@ -6432,45 +6440,29 @@
           }
         }
       ],
-      "level": "Varsity",
-      "startsAt": "2024-04-10T20:00:00.000Z",
-      "term": "spring",
-      "game": "smash",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
       "event": "MHSEL Spring 2024",
-      "notes": "",
-      "score": {
-        "them": 3,
-        "us": 0
-      },
-      "bestOf": 5,
+      "term": "spring",
       "league": "MHSEL",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "gameName": "Super Smash Bros. Ultimate",
+      "notes": "",
+      "week": "",
       "source": {
         "playvs": "614505dc-0c1a-474a-afd8-e40d2a76a297"
       },
       "clinched": "them",
-      "forfeit": null,
-      "gameName": "Super Smash Bros. Ultimate"
+      "startsAt": "2024-04-10T20:00:00.000Z",
+      "current": 3,
+      "bestOf": 5,
+      "season": "2023-24",
+      "teamId": "t3"
     },
     {
       "id": "pv9385f40fbaee48e7a6",
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "week": "",
-      "startsAt": "2024-04-10T20:00:00.000Z",
-      "league": "MHSEL",
-      "bestOf": 5,
-      "stage": "regular",
+      "current": 3,
       "source": {
         "playvs": "9385f40f-baee-48e7-a626-07e10d925e2f"
       },
-      "level": "Varsity",
+      "game": "overwatch",
       "games": [
         {
           "n": 1,
@@ -6491,133 +6483,58 @@
           "winner": "us"
         }
       ],
-      "game": "overwatch",
-      "term": "spring",
-      "opponent": {
-        "short": "",
-        "abbr": "",
-        "team": "The Silk Dragons",
-        "school": "Belding High School",
-        "logo": ""
-      },
-      "teamName": "Overwatch 2 Varsity",
-      "forfeit": null,
-      "current": 3,
-      "clinched": "us",
+      "gameName": "Overwatch 2",
       "event": "MHSEL Spring 2024",
-      "notes": "",
+      "level": "Varsity",
+      "term": "spring",
+      "teamId": "",
       "season": "2023-24",
+      "clinched": "us",
+      "startsAt": "2024-04-10T20:00:00.000Z",
+      "bestOf": 5,
       "score": {
         "us": 3,
         "them": 0
       },
-      "status": "final",
-      "gameName": "Overwatch 2",
-      "result": "W",
-      "teamId": "",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "players": []
-    },
-    {
-      "id": "pv47ea8f64d88a487580",
-      "event": "MHSEL Spring 2024",
-      "notes": "",
-      "current": 5,
-      "score": {
-        "them": 2,
-        "us": 3
-      },
-      "opponent": {
-        "abbr": "",
-        "team": "OHS RL Varsity",
-        "school": "Oakridge High School",
-        "short": "",
-        "logo": ""
-      },
+      "stage": "regular",
+      "week": "",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "teamName": "Rocket League Varsity",
+      "teamName": "Overwatch 2 Varsity",
+      "status": "final",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "result": "W",
       "league": "MHSEL",
-      "bestOf": 5,
+      "notes": "",
+      "players": [],
+      "opponent": {
+        "team": "The Silk Dragons",
+        "short": "",
+        "abbr": "",
+        "logo": "",
+        "school": "Belding High School"
+      },
+      "forfeit": null
+    },
+    {
+      "id": "pv47ea8f64d88a487580",
+      "current": 5,
+      "score": {
+        "us": 3,
+        "them": 2
+      },
+      "stage": "regular",
+      "perGame": true,
+      "startsAt": "2024-04-11T20:00:00.000Z",
+      "clinched": "us",
       "source": {
         "playvs": "47ea8f64-d88a-4875-8014-d4151d0598fc"
       },
-      "players": [
-        {
-          "id": "p-88ef0aea",
-          "name": "Kyle Greig",
-          "tag": "Ksquiggly.RL",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 9,
-            "assists": 4,
-            "saves": 6,
-            "shots": 24
-          },
-          "games": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "id": "p-a7fe3ce9",
-          "name": "Joseph Wisniewski",
-          "tag": "GoodName.mp4",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 3,
-            "assists": 3,
-            "saves": 3,
-            "shots": 12
-          },
-          "games": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "id": "p-61bdc66e",
-          "name": "Fred Nikitin",
-          "tag": "Stupid Nonsense",
-          "private": false,
-          "alum": true,
-          "stats": {
-            "goals": 5,
-            "assists": 2,
-            "saves": 5,
-            "shots": 12
-          },
-          "games": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        }
-      ],
-      "startsAt": "2024-04-11T20:00:00.000Z",
-      "perGame": true,
-      "status": "final",
-      "result": "W",
-      "term": "spring",
-      "game": "rocket-league",
-      "season": "2023-24",
-      "week": "",
-      "stage": "regular",
-      "clinched": "us",
-      "updatedAt": "2026-10-22T19:30:11.708Z",
       "level": "Varsity",
+      "bestOf": 5,
+      "week": "",
       "games": [
         {
           "n": 1,
@@ -6750,12 +6667,117 @@
           }
         }
       ],
-      "gameName": "Rocket League",
+      "season": "2023-24",
+      "event": "MHSEL Spring 2024",
       "teamId": "t5",
-      "forfeit": null
+      "gameName": "Rocket League",
+      "opponent": {
+        "team": "OHS RL Varsity",
+        "abbr": "",
+        "logo": "",
+        "school": "Oakridge High School",
+        "short": ""
+      },
+      "result": "W",
+      "notes": "",
+      "term": "spring",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "status": "final",
+      "players": [
+        {
+          "id": "p-88ef0aea",
+          "name": "Kyle Greig",
+          "tag": "Ksquiggly.RL",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 9,
+            "assists": 4,
+            "saves": 6,
+            "shots": 24
+          },
+          "games": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "p-a7fe3ce9",
+          "name": "Joseph Wisniewski",
+          "tag": "GoodName.mp4",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 3,
+            "assists": 3,
+            "saves": 3,
+            "shots": 12
+          },
+          "games": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "p-61bdc66e",
+          "name": "Fred Nikitin",
+          "tag": "Stupid Nonsense",
+          "private": false,
+          "alum": true,
+          "stats": {
+            "goals": 5,
+            "assists": 2,
+            "saves": 5,
+            "shots": 12
+          },
+          "games": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "forfeit": null,
+      "teamName": "Rocket League Varsity",
+      "game": "rocket-league",
+      "league": "MHSEL",
+      "updatedAt": "2026-10-22T19:30:11.708Z"
     },
     {
       "id": "pvd42cf035b95643d4aa",
+      "players": [
+        {
+          "id": "p-76fdf892",
+          "name": "Jack Tenbusch",
+          "tag": "JTR0X12308",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "game": "madden",
+      "term": "spring",
+      "level": "Varsity",
+      "result": "L",
+      "league": "MHSEL",
+      "week": "",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "status": "final",
+      "forfeit": null,
+      "current": 2,
+      "stage": "regular",
+      "bestOf": 3,
       "games": [
         {
           "n": 1,
@@ -6776,81 +6798,56 @@
           }
         }
       ],
-      "level": "Varsity",
-      "startsAt": "2024-04-11T20:00:00.000Z",
-      "season": "2023-24",
-      "players": [
-        {
-          "id": "p-76fdf892",
-          "name": "Jack Tenbusch",
-          "tag": "JTR0X12308",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "teamName": "Madden NFL Madden JTROX",
-      "league": "MHSEL",
-      "current": 2,
-      "forfeit": null,
-      "bestOf": 3,
-      "game": "madden",
-      "notes": "",
-      "teamId": "",
-      "status": "final",
-      "gameName": "Madden NFL",
+      "score": {
+        "them": 2,
+        "us": 0
+      },
       "source": {
         "playvs": "d42cf035-b956-43d4-aae9-e87473387820"
       },
-      "stage": "regular",
-      "result": "L",
+      "gameName": "Madden NFL",
+      "teamName": "Madden NFL Madden JTROX",
+      "event": "MHSEL Spring 2024",
+      "season": "2023-24",
+      "opponent": {
+        "abbr": "",
+        "logo": "",
+        "team": "Grand Blanc Madden Black",
+        "short": "",
+        "school": "Grand Blanc Community High School"
+      },
+      "notes": "",
       "stream": {
         "vod": "",
         "live": ""
       },
-      "score": {
-        "us": 0,
-        "them": 2
-      },
-      "event": "MHSEL Spring 2024",
-      "opponent": {
-        "school": "Grand Blanc Community High School",
-        "abbr": "",
-        "logo": "",
-        "team": "Grand Blanc Madden Black",
-        "short": ""
-      },
-      "week": "",
+      "startsAt": "2024-04-11T20:00:00.000Z",
       "clinched": "them",
-      "term": "spring",
-      "updatedAt": "2026-10-08T19:56:21.285Z"
+      "teamId": ""
     },
     {
       "id": "pv99ea001f28a748dfb6",
-      "opponent": {
-        "abbr": "",
-        "school": "Bloomfield Hills High School",
-        "short": "",
-        "logo": "",
-        "team": "Bloomfield Hills Black Hawks (Silver)"
-      },
-      "term": "spring",
-      "game": "splatoon",
-      "teamName": "Splatoon 3 Varsity",
+      "season": "2023-24",
       "teamId": "",
-      "notes": "",
-      "status": "final",
-      "result": "L",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "event": "MHSEL Spring 2024",
-      "startsAt": "2024-04-12T20:00:57.000Z",
-      "forfeit": null,
-      "week": "",
       "score": {
         "them": 3,
         "us": 0
       },
-      "season": "2023-24",
+      "stage": "regular",
+      "opponent": {
+        "school": "Bloomfield Hills High School",
+        "logo": "",
+        "abbr": "",
+        "short": "",
+        "team": "Bloomfield Hills Black Hawks (Silver)"
+      },
+      "current": 3,
+      "bestOf": 5,
+      "game": "splatoon",
+      "source": {
+        "playvs": "99ea001f-28a7-48df-b6c3-ba721015090d"
+      },
+      "level": "Varsity",
       "games": [
         {
           "n": 1,
@@ -6889,20 +6886,23 @@
           }
         }
       ],
-      "level": "Varsity",
-      "stage": "regular",
-      "current": 3,
-      "source": {
-        "playvs": "99ea001f-28a7-48df-b6c3-ba721015090d"
-      },
-      "bestOf": 5,
+      "term": "spring",
+      "event": "MHSEL Spring 2024",
+      "teamName": "Splatoon 3 Varsity",
       "league": "MHSEL",
-      "gameName": "Splatoon 3",
+      "notes": "",
       "clinched": "them",
+      "startsAt": "2024-04-12T20:00:57.000Z",
+      "week": "",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "forfeit": null,
       "stream": {
-        "live": "",
-        "vod": ""
+        "vod": "",
+        "live": ""
       },
+      "status": "final",
+      "result": "L",
+      "gameName": "Splatoon 3",
       "players": [
         {
           "id": "p-7b5cf8bf",
@@ -6939,35 +6939,27 @@
     },
     {
       "id": "pv567546bb58884488bb",
-      "game": "overwatch",
+      "current": 4,
+      "league": "MHSEL",
       "term": "spring",
-      "opponent": {
-        "team": "Rockford Rush",
-        "school": "",
-        "logo": "",
-        "short": "",
-        "abbr": ""
-      },
+      "gameName": "Overwatch 2",
+      "game": "overwatch",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "status": "final",
       "stream": {
         "live": "",
         "vod": ""
       },
-      "teamName": "Overwatch 2 Varsity",
-      "source": {
-        "playvs": "567546bb-5888-4488-bb40-29a024155aae"
-      },
-      "notes": "",
-      "league": "MHSEL",
-      "bestOf": 5,
+      "clinched": "us",
       "startsAt": "2024-04-15T20:00:00.000Z",
-      "event": "MHSEL Spring 2024",
-      "week": "",
-      "score": {
-        "us": 3,
-        "them": 1
-      },
-      "forfeit": null,
+      "result": "W",
+      "notes": "",
+      "season": "2023-24",
+      "teamName": "Overwatch 2 Varsity",
       "level": "Varsity",
+      "teamId": "",
+      "bestOf": 5,
+      "event": "MHSEL Spring 2024",
       "games": [
         {
           "n": 1,
@@ -6994,20 +6986,41 @@
           "winner": "us"
         }
       ],
-      "current": 4,
       "stage": "playoffs",
-      "season": "2023-24",
-      "status": "final",
-      "result": "W",
-      "teamId": "",
-      "gameName": "Overwatch 2",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "score": {
+        "us": 3,
+        "them": 1
+      },
+      "week": "",
+      "source": {
+        "playvs": "567546bb-5888-4488-bb40-29a024155aae"
+      },
       "players": [],
-      "clinched": "us"
+      "opponent": {
+        "short": "",
+        "logo": "",
+        "team": "Rockford Rush",
+        "school": "",
+        "abbr": ""
+      },
+      "forfeit": null
     },
     {
       "id": "pv97e710b9635045a695",
-      "season": "2023-24",
+      "result": "L",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "status": "final",
+      "gameName": "Rocket League",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "week": "",
+      "notes": "",
+      "current": 5,
+      "league": "MHSEL",
+      "clinched": "them",
+      "startsAt": "2024-04-15T20:00:00.000Z",
       "players": [
         {
           "id": "p-8a733446",
@@ -7034,27 +7047,7 @@
           "stats": {}
         }
       ],
-      "status": "final",
-      "startsAt": "2024-04-15T20:00:00.000Z",
-      "result": "L",
-      "teamId": "t5",
-      "notes": "",
-      "current": 5,
-      "event": "MHSEL Spring 2024",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "opponent": {
-        "logo": "",
-        "short": "",
-        "school": "",
-        "team": "LHS Rocket League Black",
-        "abbr": ""
-      },
-      "score": {
-        "us": 1,
-        "them": 4
-      },
-      "teamName": "Rocket League Varsity",
-      "level": "Varsity",
+      "term": "spring",
       "games": [
         {
           "n": 1,
@@ -7187,27 +7180,81 @@
           }
         }
       ],
-      "clinched": "them",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "stage": "playoffs",
-      "week": "",
-      "gameName": "Rocket League",
+      "event": "MHSEL Spring 2024",
       "forfeit": null,
+      "level": "Varsity",
+      "teamName": "Rocket League Varsity",
       "source": {
         "playvs": "97e710b9-6350-45a6-95c0-d9292d720a8e"
       },
+      "opponent": {
+        "abbr": "",
+        "team": "LHS Rocket League Black",
+        "school": "",
+        "logo": "",
+        "short": ""
+      },
+      "bestOf": 7,
       "game": "rocket-league",
-      "term": "spring",
-      "league": "MHSEL",
-      "bestOf": 7
+      "teamId": "t5",
+      "score": {
+        "us": 1,
+        "them": 4
+      },
+      "stage": "playoffs",
+      "season": "2023-24"
     },
     {
       "id": "pvd6e8b3ead9ee49bba0",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "players": [
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-348eb1ef",
+          "name": "Nicholas Cipolla",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "term": "spring",
+      "game": "smash",
       "gameName": "Super Smash Bros. Ultimate",
       "level": "Varsity",
+      "result": "W",
+      "league": "MHSEL",
+      "teamName": "Smash Varsity",
+      "week": "",
+      "opponent": {
+        "team": "Caro Tigers Super Smash",
+        "school": "Caro High School",
+        "abbr": "",
+        "logo": "",
+        "short": ""
+      },
+      "status": "final",
+      "forfeit": null,
+      "current": 3,
+      "startsAt": "2024-04-15T20:00:00.000Z",
+      "stage": "playoffs",
+      "clinched": "us",
+      "bestOf": 5,
       "games": [
         {
           "n": 1,
@@ -7237,6 +7284,103 @@
           }
         }
       ],
+      "score": {
+        "us": 3,
+        "them": 0
+      },
+      "source": {
+        "playvs": "d6e8b3ea-d9ee-49bb-a063-fd2e6a43927d"
+      },
+      "event": "MHSEL Spring 2024",
+      "season": "2023-24",
+      "notes": "",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "teamId": "t3"
+    },
+    {
+      "id": "pv72d1fa0282424a659e",
+      "season": "2023-24",
+      "teamId": "",
+      "term": "spring",
+      "players": [],
+      "bestOf": 5,
+      "clinched": "them",
+      "startsAt": "2024-04-17T20:00:00.000Z",
+      "forfeit": null,
+      "game": "overwatch",
+      "source": {
+        "playvs": "72d1fa02-8242-4a65-9ec1-fbff89713525"
+      },
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "notes": "",
+      "gameName": "Overwatch 2",
+      "level": "Varsity",
+      "opponent": {
+        "short": "",
+        "team": "Novi Wildcats Varsity",
+        "school": "Novi High School",
+        "abbr": "",
+        "logo": ""
+      },
+      "league": "MHSEL",
+      "event": "MHSEL Spring 2024",
+      "games": [
+        {
+          "n": 1,
+          "us": 0,
+          "them": 0,
+          "winner": "them"
+        },
+        {
+          "n": 2,
+          "us": 0,
+          "them": 0,
+          "winner": "them"
+        },
+        {
+          "n": 3,
+          "us": 0,
+          "them": 0,
+          "winner": "them"
+        }
+      ],
+      "score": {
+        "us": 0,
+        "them": 3
+      },
+      "stage": "playoffs",
+      "current": 3,
+      "week": "",
+      "status": "final",
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "result": "L",
+      "teamName": "Overwatch 2 Varsity"
+    },
+    {
+      "id": "pve806c850e2414615b1",
+      "teamName": "Smash Varsity",
+      "notes": "",
+      "result": "W",
+      "gameName": "Super Smash Bros. Ultimate",
+      "forfeit": null,
+      "league": "MHSEL",
+      "current": 4,
+      "status": "final",
+      "score": {
+        "us": 3,
+        "them": 1
+      },
+      "startsAt": "2024-04-17T20:00:00.000Z",
+      "game": "smash",
+      "term": "spring",
+      "clinched": "us",
+      "week": "",
       "players": [
         {
           "id": "p-5ecf28c2",
@@ -7263,125 +7407,20 @@
           "stats": {}
         }
       ],
-      "forfeit": null,
-      "current": 3,
-      "teamName": "Smash Varsity",
-      "game": "smash",
-      "source": {
-        "playvs": "d6e8b3ea-d9ee-49bb-a063-fd2e6a43927d"
-      },
-      "startsAt": "2024-04-15T20:00:00.000Z",
-      "result": "W",
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "notes": "",
-      "score": {
-        "us": 3,
-        "them": 0
-      },
-      "clinched": "us",
-      "status": "final",
-      "teamId": "t3",
-      "stage": "playoffs",
-      "league": "MHSEL",
-      "bestOf": 5,
       "event": "MHSEL Spring 2024",
-      "opponent": {
-        "short": "",
-        "abbr": "",
-        "logo": "",
-        "team": "Caro Tigers Super Smash",
-        "school": "Caro High School"
-      },
-      "season": "2023-24",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "term": "spring",
-      "week": ""
-    },
-    {
-      "id": "pv72d1fa0282424a659e",
-      "season": "2023-24",
-      "status": "final",
-      "result": "L",
-      "forfeit": null,
-      "notes": "",
-      "teamId": "",
-      "clinched": "them",
-      "event": "MHSEL Spring 2024",
-      "gameName": "Overwatch 2",
-      "score": {
-        "us": 0,
-        "them": 3
-      },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "level": "Varsity",
-      "games": [
-        {
-          "n": 1,
-          "us": 0,
-          "them": 0,
-          "winner": "them"
-        },
-        {
-          "n": 2,
-          "us": 0,
-          "them": 0,
-          "winner": "them"
-        },
-        {
-          "n": 3,
-          "us": 0,
-          "them": 0,
-          "winner": "them"
-        }
-      ],
-      "stream": {
-        "live": "",
-        "vod": ""
-      },
-      "stage": "playoffs",
-      "players": [],
-      "week": "",
-      "opponent": {
-        "abbr": "",
-        "school": "Novi High School",
-        "short": "",
-        "logo": "",
-        "team": "Novi Wildcats Varsity"
-      },
-      "teamName": "Overwatch 2 Varsity",
-      "source": {
-        "playvs": "72d1fa02-8242-4a65-9ec1-fbff89713525"
-      },
-      "game": "overwatch",
-      "term": "spring",
-      "league": "MHSEL",
-      "current": 3,
       "bestOf": 5,
-      "startsAt": "2024-04-17T20:00:00.000Z"
-    },
-    {
-      "id": "pve806c850e2414615b1",
-      "term": "spring",
-      "notes": "",
-      "week": "",
       "opponent": {
-        "abbr": "",
         "logo": "",
+        "abbr": "",
+        "short": "",
         "team": "Marauder Smash",
-        "school": "Oscar A. Carlson High School",
-        "short": ""
-      },
-      "result": "W",
-      "stream": {
-        "live": "",
-        "vod": ""
+        "school": "Oscar A. Carlson High School"
       },
       "source": {
         "playvs": "e806c850-e241-4615-b1e8-2766458d28c3"
       },
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "stage": "playoffs",
       "games": [
         {
           "n": 1,
@@ -7420,58 +7459,33 @@
           }
         }
       ],
-      "clinched": "us",
-      "level": "Varsity",
-      "bestOf": 5,
-      "startsAt": "2024-04-17T20:00:00.000Z",
-      "league": "MHSEL",
-      "current": 4,
-      "teamName": "Smash Varsity",
-      "game": "smash",
-      "teamId": "t3",
-      "forfeit": null,
-      "status": "final",
-      "players": [
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-348eb1ef",
-          "name": "Nicholas Cipolla",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "event": "MHSEL Spring 2024",
-      "score": {
-        "us": 3,
-        "them": 1
-      },
       "season": "2023-24",
-      "gameName": "Super Smash Bros. Ultimate",
-      "stage": "playoffs"
+      "stream": {
+        "live": "",
+        "vod": ""
+      },
+      "level": "Varsity",
+      "teamId": "t3"
     },
     {
       "id": "pv79718dee6472494792",
-      "teamId": "",
-      "current": 2,
-      "stage": "playoffs",
+      "level": "Varsity",
+      "status": "final",
+      "week": "",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "result": "L",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "event": "MHSEL Spring 2024",
+      "opponent": {
+        "short": "",
+        "school": "Grand Blanc Community High School",
+        "abbr": "",
+        "team": "Grand Blanc Madden Black",
+        "logo": ""
+      },
       "games": [
         {
           "n": 1,
@@ -7492,20 +7506,14 @@
           }
         }
       ],
-      "level": "Varsity",
-      "opponent": {
-        "team": "Grand Blanc Madden Black",
-        "logo": "",
-        "short": "",
-        "school": "Grand Blanc Community High School",
-        "abbr": ""
+      "score": {
+        "them": 2,
+        "us": 0
       },
-      "game": "madden",
-      "term": "spring",
+      "stage": "playoffs",
       "teamName": "Madden NFL Madden JTROX",
-      "week": "",
-      "season": "2023-24",
-      "status": "final",
+      "league": "MHSEL",
+      "forfeit": null,
       "players": [
         {
           "id": "p-76fdf892",
@@ -7516,90 +7524,22 @@
           "stats": {}
         }
       ],
+      "game": "madden",
+      "clinched": "them",
       "startsAt": "2024-04-18T20:00:00.000Z",
-      "result": "L",
-      "bestOf": 3,
-      "league": "MHSEL",
       "source": {
         "playvs": "79718dee-6472-4947-92ec-1480e5907b07"
       },
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "event": "MHSEL Spring 2024",
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "clinched": "them",
-      "notes": "",
+      "current": 2,
+      "season": "2023-24",
       "gameName": "Madden NFL",
-      "score": {
-        "us": 0,
-        "them": 2
-      },
-      "forfeit": null
+      "teamId": "",
+      "term": "spring",
+      "bestOf": 3,
+      "notes": ""
     },
     {
       "id": "pvcaf21d6d77154b4f92",
-      "gameName": "Super Smash Bros. Ultimate",
-      "teamId": "t3",
-      "players": [
-        {
-          "id": "p-348eb1ef",
-          "name": "Nicholas Cipolla",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-7d79ca92",
-          "name": "Brandon Sommers",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        },
-        {
-          "id": "p-5ecf28c2",
-          "name": "Griffen Applebee",
-          "tag": "",
-          "private": false,
-          "alum": true,
-          "stats": {}
-        }
-      ],
-      "status": "final",
-      "bestOf": 5,
-      "league": "MHSEL",
-      "teamName": "Smash Varsity",
-      "event": "MHSEL Spring 2024",
-      "season": "2023-24",
-      "startsAt": "2024-04-19T20:00:00.000Z",
-      "score": {
-        "them": 3,
-        "us": 2
-      },
-      "forfeit": null,
-      "current": 5,
-      "stage": "playoffs",
-      "game": "smash",
-      "notes": "",
-      "clinched": "them",
-      "updatedAt": "2026-10-08T19:56:21.285Z",
-      "term": "spring",
-      "opponent": {
-        "short": "",
-        "abbr": "",
-        "logo": "",
-        "team": "Wildcat Smash 1",
-        "school": "Northview High School"
-      },
-      "stream": {
-        "vod": "",
-        "live": ""
-      },
-      "result": "L",
-      "week": "",
       "games": [
         {
           "n": 1,
@@ -7647,10 +7587,70 @@
           }
         }
       ],
+      "stage": "playoffs",
+      "status": "final",
+      "bestOf": 5,
+      "level": "Varsity",
+      "league": "MHSEL",
+      "result": "L",
+      "teamName": "Smash Varsity",
+      "gameName": "Super Smash Bros. Ultimate",
+      "teamId": "t3",
+      "players": [
+        {
+          "id": "p-348eb1ef",
+          "name": "Nicholas Cipolla",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-7d79ca92",
+          "name": "Brandon Sommers",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        },
+        {
+          "id": "p-5ecf28c2",
+          "name": "Griffen Applebee",
+          "tag": "",
+          "private": false,
+          "alum": true,
+          "stats": {}
+        }
+      ],
+      "notes": "",
+      "updatedAt": "2026-10-08T19:56:21.285Z",
+      "stream": {
+        "vod": "",
+        "live": ""
+      },
+      "event": "MHSEL Spring 2024",
+      "startsAt": "2024-04-19T20:00:00.000Z",
       "source": {
         "playvs": "caf21d6d-7715-4b4f-9257-44dee5cfd718"
       },
-      "level": "Varsity"
+      "week": "",
+      "clinched": "them",
+      "term": "spring",
+      "game": "smash",
+      "season": "2023-24",
+      "score": {
+        "us": 2,
+        "them": 3
+      },
+      "opponent": {
+        "short": "",
+        "school": "Northview High School",
+        "team": "Wildcat Smash 1",
+        "logo": "",
+        "abbr": ""
+      },
+      "current": 5,
+      "forfeit": null
     }
   ]
 }

@@ -167,7 +167,7 @@ function awardRecs(site){
 }
 function recs(site){ return on(site, "records") ? [...(site.records || []).filter(r => r.title), ...awardRecs(site)] : []; }
 const recType = r => r.type || "milestone";
-const recGame = (site, r) => (site.games || []).find(g => g.key === r.game);
+const recGame = (site, r) => r.game ? [...(site.games || []), ...(site.otherGames || [])].find(g => g.key === r.game) : undefined;
 /* "Fall 2024" -> 2024-25, "Spring 2026" / "March 2026" -> 2025-26. School years start in July. */
 function recSeason(r){
   const t = String(r.year || ""), y = +(t.match(/\b(20\d\d)\b/) || [])[1]; if (!y) return "";
@@ -450,7 +450,7 @@ async function boot(){
   document.body.insertAdjacentHTML("afterbegin", header(site));
   const render = {home, teams, standings, playoffs, schedule, results, player, coach, newsletters, media, about, legacy, rival, opponent, future}[PAGE] || home;
   app.innerHTML = render(site, issues);
-  if (["home", "schedule", "results", "player", "coach", "legacy", "rival", "opponent", "teams", "playoffs"].includes(PAGE)) import(BASE + "assets/live.js?v=67").then(L => {
+  if (["home", "schedule", "results", "player", "coach", "legacy", "rival", "opponent", "teams", "playoffs"].includes(PAGE)) import(BASE + "assets/live.js?v=68").then(L => {
     if (PAGE === "legacy") L.startLegacy(site); if (PAGE === "rival") L.startRival(site); if (PAGE === "opponent") L.startOpponent(site); if (PAGE === "teams"){ L.startTeamRecords(site); L.startBrackets(site); } if (PAGE === "playoffs") L.startBrackets(site);
     if (PAGE === "home" || PAGE === "schedule") L.startUpcoming(site, upcoming(issues));
     if (PAGE === "home") L.startStrip(site); if (PAGE === "results") L.startResults(site); if (PAGE === "player") L.startPlayer(site); if (PAGE === "coach") L.startCoach(site);

@@ -87,7 +87,9 @@ export function abbrFor(school){
 }
 export function gameFor(site, key){
   const g = (site?.games || []).find(x => x.key === key);
-  return g ? {...g, bestOf:+g.bestOf || 1, teamSize:+g.teamSize || 0, statList:statList(g.stats)} : {key, name:key || "Game", short:key || "Game", unit:"Game", points:"", bestOf:3, statList:[]};
+  if (g) return {...g, bestOf:+g.bestOf || 1, teamSize:+g.teamSize || 0, statList:statList(g.stats)};
+  const o = (site?.otherGames || []).find(x => x.key === key); /* league titles we don't keep scores for: just a proper name */
+  return {key, name:o?.name || key || "Game", short:o?.short || o?.name || key || "Game", unit:"Game", points:"", bestOf:3, statList:[]};
 }
 export function statList(s){
   if (Array.isArray(s)) return s;

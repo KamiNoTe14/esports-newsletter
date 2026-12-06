@@ -2,7 +2,7 @@
    Live scores come from the Firestore "public/scoreboard" summary (pushed instantly, about 1 read per update).
    Finished matches with full detail come from the repo backup, data/matches/<season>.json
    (refreshed automatically every hour by a GitHub Action). The two are merged by match id. */
-import {slug, seasonOf, seasonList, seasonLabel, gameFor, oppShort, rivalFor, roundLabel, postseason, fmtStat, fmtDay, fmtTime, isMock, FIREBASE_CONFIG, schoolInfo, shortSchool} from "./matches.js?v=27";
+import {slug, seasonOf, seasonList, seasonLabel, gameFor, oppShort, rivalFor, roundLabel, postseason, fmtStat, fmtDay, fmtTime, isMock, FIREBASE_CONFIG, schoolInfo, shortSchool} from "./matches.js?v=28";
 import {bioDraft, isSenior, buildRecords, programRecords, legacyRecords, termLabel} from "./records.js?v=5";
 
 const BASE = new URL("../", import.meta.url).href;
@@ -465,7 +465,7 @@ function drawCoach(site, host, all){
 }
 /* Awards & nominations (Site Manager) for these ids ("p-…", "coach:name", "program"): badge text, won first. */
 export function awardsFor(site, ids){
-  const set = new Set(ids), g = k => { const x = (site.games || []).find(y => y.key === k); return x ? (x.short || x.name) : ""; };
+  const set = new Set(ids), g = k => { const x = [...(site.games || []), ...(site.otherGames || [])].find(y => y.key === k); return x ? (x.short || x.name) : ""; };
   return (site.awards || []).filter(a => a.title && set.has(a.who)).sort((a, b) => (a.status === "Won" || !a.status ? 0 : 1) - (b.status === "Won" || !b.status ? 0 : 1) || String(b.season).localeCompare(String(a.season)))
     .map(a => `${a.title}${a.status === "Nominated" ? " nominee" : a.status === "Finalist" ? " finalist" : ""}${a.season ? ` ${a.season}` : ""}${a.game && g(a.game) ? ` · ${g(a.game)}` : ""}`);
 }

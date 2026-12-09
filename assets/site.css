@@ -663,3 +663,10 @@ a.opp-card .more{margin-left:auto;font:700 13px var(--body);letter-spacing:.08em
 .bk-tab:hover{border-color:rgba(255,188,5,.5)}
 .bk-tab[aria-selected="true"]{background:var(--gold, #FFBC05);border-color:var(--gold, #FFBC05);color:#0B1D33}
 .bk-tab[aria-selected="true"] small{opacity:.85}
+
+/* Coach pages: a big portrait photo instead of the small player square */
+.coach-h .player-rec b{white-space:nowrap}
+.coach-h .player-photo{width:clamp(200px,24vw,300px);height:auto;aspect-ratio:4/5;object-position:50% 20%;border-radius:22px;border-width:4px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.coach-h .player-photo.ph{font-size:120px}
+.coach-h .player-top{gap:36px}
+@media (max-width:760px){ .coach-h .player-top{grid-template-columns:1fr} .coach-h .player-photo{width:min(70vw,260px);justify-self:center} .coach-h .player-top > div:nth-child(2){text-align:center} .coach-h .chips{justify-content:center} }

@@ -442,7 +442,7 @@ function drawCoach(site, host, all){
   const bySeason = seasons.slice().reverse().map(se => { const l = ms.filter(m => m.season === se), w = l.filter(m => m.result === "W").length, p = l.filter(m => m.stage === "playoffs" || m.stage === "finals");
     const best = book.filter(r => recSeasonOf(r.year) === se).map(r => [r.org, r.title, r.game ? `(${gameFor(site, r.game).short || gameFor(site, r.game).name})` : ""].filter(Boolean).join(" "));
     return `<tr><td>${esc(se.replace("-", "–"))}</td><td>${w}–${l.length - w}</td><td>${new Set(p.map(m => [m.term, m.teamId || m.teamName, m.league].join("|"))).size || "–"}</td><td>${p.length ? `${p.filter(m => m.result === "W").length}–${p.filter(m => m.result === "L").length}` : "–"}</td><td>${best.map(esc).join("<br>") || `<span class="muted">–</span>`}</td></tr>`; }).join("");
-  host.innerHTML = `<section class="page-h player-h"><div class="wrap player-top">
+  host.innerHTML = `<section class="page-h player-h coach-h"><div class="wrap player-top">
       ${c.photo ? `<img class="player-photo" src="${esc(src(c.photo))}" alt="">` : `<div class="player-photo ph">${esc(c.name[0])}</div>`}
       <div><p class="eyebrow">Hartland Esports${g ? ` · ${esc(g.name)}` : ""}</p><h1 style="font-size:clamp(36px,5.6vw,64px)">Coach ${esc(c.name)}</h1>
         <div class="chips"><span class="chip gold">${esc(c.title || c.role || "Coach")}</span>${span ? `<span class="chip">${esc(span)}</span>` : ""}${c.email ? `<a class="chip" href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : ""}</div></div>

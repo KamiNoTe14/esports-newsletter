@@ -179,9 +179,9 @@ table.tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;
 .news-meta{font-size:13px;color:var(--muted);letter-spacing:.04em}
 
 /* sponsors */
-.sponsors{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
-.sponsor{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:120px;text-align:center;text-decoration:none;color:var(--text);background:#F4F6F9;border-radius:var(--r);padding:16px}
-.sponsor img{max-height:70px;width:auto;object-fit:contain}
+.sponsors{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.sponsor{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:150px;text-align:center;text-decoration:none;color:var(--text);background:#F4F6F9;border-radius:var(--r);padding:20px 24px}
+.sponsor img{max-height:96px;max-width:100%;width:auto;object-fit:contain}
 .sponsor span{color:#1B2B3F;font-weight:700}
 .sponsor:hover{outline:2px solid var(--gold)}
 
